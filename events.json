@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:46:26.375175",
+  "updated_at": "2026-11-30T20:54:13.471168",
   "events_by_person": {
     "misha": [
       {
@@ -1264,20 +1264,22 @@
         "sheet": "Ноябрь 2026"
       },
       {
-        "uid": "967e82bb269fed86@yandex-ag",
+        "uid": "416f9b12bd46e9f0@yandex-ag",
         "date": "2026-12-01",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "10:00-17:00 Осмотр дом Мельникова после реставрации",
+        "full_text": "10:00-15:00 Осмотр дом Мельникова после реставрации Локация: 3. улица Воздвиженка, 5/25с1 + \nКривоарбатский пер., 8, стр. 1 ТЗ https://disk.yandex.ru/i/Rh9L_EW5nn3DBw",
         "title": "Осмотр дом Мельникова после реставрации",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\n10:00-17:00 Осмотр дом Мельникова после реставрации",
-        "location": "",
-        "urls": [],
+        "description": "📍 Адрес: улица Воздвиженка, 5/25с1 +\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%92%D0%BE%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0%2C%205/25%D1%811%20%2B\n🧭 Apple Карты: https://maps.apple.com/?q=%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%92%D0%BE%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0%2C%205/25%D1%811%20%2B\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Rh9L_EW5nn3DBw\n\n📋 Детали и ТЗ:\n10:00-15:00 Осмотр дом Мельникова после реставрации Локация: 3. улица Воздвиженка, 5/25с1 + \nКривоарбатский пер., 8, стр. 1 ТЗ https://disk.yandex.ru/i/Rh9L_EW5nn3DBw",
+        "location": "улица Воздвиженка, 5/25с1 +",
+        "urls": [
+          "https://disk.yandex.ru/i/Rh9L_EW5nn3DBw"
+        ],
         "start_time": "10:00",
-        "end_time": "17:00",
+        "end_time": "15:00",
         "is_all_day": false,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -1294,7 +1296,24 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "64",
+        "row": "66",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "0ae484407e40b9b9@yandex-ag",
+        "date": "2026-12-03",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Обработка и сдача сов до 15:00",
+        "title": "Обработка и сдача сов",
+        "deadline": "до 15:00",
+        "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nОбработка и сдача сов до 15:00",
+        "location": "",
+        "urls": [],
+        "start_time": "13:00",
+        "end_time": "15:00",
+        "is_all_day": false,
+        "row": "63",
         "sheet": "декабрь 2026"
       },
       {
@@ -1311,24 +1330,26 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "ce116e475226dcec@yandex-ag",
+        "uid": "9e096ac12715d61b@yandex-ag",
         "date": "2026-12-04",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "Обработка и сдача фото сов до 15:00",
-        "title": "Обработка и сдача фото сов",
-        "deadline": "до 15:00",
-        "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nОбработка и сдача фото сов до 15:00",
+        "full_text": "10:00-12:00 реставратор елочных игрушек (Летников/Истории) https://disk.yandex.ru/i/45GhflelkDFUyg",
+        "title": "реставратор елочных игрушек (Летников/Истории)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/45GhflelkDFUyg\n\n📋 Детали и ТЗ:\n10:00-12:00 реставратор елочных игрушек (Летников/Истории) https://disk.yandex.ru/i/45GhflelkDFUyg",
         "location": "",
-        "urls": [],
-        "start_time": "13:00",
-        "end_time": "15:00",
+        "urls": [
+          "https://disk.yandex.ru/i/45GhflelkDFUyg"
+        ],
+        "start_time": "10:00",
+        "end_time": "12:00",
         "is_all_day": false,
-        "row": "59",
+        "row": "60",
         "sheet": "декабрь 2026"
       },
       {
@@ -1345,7 +1366,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "57",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -1362,7 +1383,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -1551,7 +1572,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "94",
+        "row": "96",
         "sheet": "декабрь 2026"
       },
       {
@@ -2823,7 +2844,7 @@
         "start_time": "09:00",
         "end_time": "11:00",
         "is_all_day": false,
-        "row": "67",
+        "row": "69",
         "sheet": "декабрь 2026"
       },
       {
@@ -2842,7 +2863,7 @@
         "start_time": "09:50",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -2861,7 +2882,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "64",
+        "row": "66",
         "sheet": "декабрь 2026"
       },
       {
@@ -2880,7 +2901,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -2897,7 +2918,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "60",
         "sheet": "декабрь 2026"
       },
       {
@@ -2916,7 +2937,26 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "53",
+        "row": "54",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "3bc2784078ec8b1c@yandex-ag",
+        "date": "2026-12-08",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "13:00-14:30 книжный проект ReBooks  Локация: 3)  Твардовского 8к3 https://disk.yandex.ru/i/m5yva68yueqe1Q",
+        "title": "книжный проект ReBooks",
+        "deadline": "",
+        "description": "📍 Адрес: Твардовского 8к3\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A2%D0%B2%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%208%D0%BA3\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A2%D0%B2%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%208%D0%BA3\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/m5yva68yueqe1Q\n\n📋 Детали и ТЗ:\n13:00-14:30 книжный проект ReBooks  Локация: 3)  Твардовского 8к3 https://disk.yandex.ru/i/m5yva68yueqe1Q",
+        "location": "Твардовского 8к3",
+        "urls": [
+          "https://disk.yandex.ru/i/m5yva68yueqe1Q"
+        ],
+        "start_time": "13:00",
+        "end_time": "14:30",
+        "is_all_day": false,
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -2935,7 +2975,7 @@
         "start_time": "14:00",
         "end_time": "16:00",
         "is_all_day": false,
-        "row": "50",
+        "row": "51",
         "sheet": "декабрь 2026"
       },
       {
@@ -4277,7 +4317,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -4294,7 +4334,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "64",
+        "row": "66",
         "sheet": "декабрь 2026"
       },
       {
@@ -4311,7 +4351,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "61",
+        "row": "63",
         "sheet": "декабрь 2026"
       },
       {
@@ -4328,7 +4368,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "60",
         "sheet": "декабрь 2026"
       },
       {
@@ -4345,7 +4385,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "57",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -4362,7 +4402,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -4379,7 +4419,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "53",
+        "row": "54",
         "sheet": "декабрь 2026"
       },
       {
@@ -4396,7 +4436,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "50",
+        "row": "51",
         "sheet": "декабрь 2026"
       },
       {
@@ -5688,6 +5728,25 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
+        "row": "68",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "ac6f2e12f7eb362e@yandex-ag",
+        "date": "2026-12-02",
+        "person_key": "dima",
+        "person_name": "Дмитрий Беляев",
+        "full_text": "Подрезать видео для Сит. центра https://disk.yandex.ru/i/oE3Oo57-wBjThA",
+        "title": "Подрезать видео для Сит. центра",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/oE3Oo57-wBjThA\n\n📋 Детали и ТЗ:\nПодрезать видео для Сит. центра https://disk.yandex.ru/i/oE3Oo57-wBjThA",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/oE3Oo57-wBjThA"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
         "row": "66",
         "sheet": "декабрь 2026"
       },
@@ -5705,7 +5764,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "61",
+        "row": "63",
         "sheet": "декабрь 2026"
       },
       {
@@ -5722,7 +5781,7 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -5739,7 +5798,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "61",
         "sheet": "декабрь 2026"
       },
       {
@@ -5756,7 +5815,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "53",
+        "row": "54",
         "sheet": "декабрь 2026"
       },
       {
@@ -5773,7 +5832,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "50",
+        "row": "51",
         "sheet": "декабрь 2026"
       },
       {
@@ -6031,7 +6090,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "94",
+      "row": "96",
       "sheet": "декабрь 2026"
     },
     {
@@ -10608,7 +10667,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -10625,7 +10684,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -10644,7 +10703,7 @@
       "start_time": "09:00",
       "end_time": "11:00",
       "is_all_day": false,
-      "row": "67",
+      "row": "69",
       "sheet": "декабрь 2026"
     },
     {
@@ -10663,24 +10722,26 @@
       "start_time": "09:50",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "967e82bb269fed86@yandex-ag",
+      "uid": "416f9b12bd46e9f0@yandex-ag",
       "date": "2026-12-01",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "10:00-17:00 Осмотр дом Мельникова после реставрации",
+      "full_text": "10:00-15:00 Осмотр дом Мельникова после реставрации Локация: 3. улица Воздвиженка, 5/25с1 + \nКривоарбатский пер., 8, стр. 1 ТЗ https://disk.yandex.ru/i/Rh9L_EW5nn3DBw",
       "title": "Осмотр дом Мельникова после реставрации",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\n10:00-17:00 Осмотр дом Мельникова после реставрации",
-      "location": "",
-      "urls": [],
+      "description": "📍 Адрес: улица Воздвиженка, 5/25с1 +\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%92%D0%BE%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0%2C%205/25%D1%811%20%2B\n🧭 Apple Карты: https://maps.apple.com/?q=%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%92%D0%BE%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0%2C%205/25%D1%811%20%2B\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Rh9L_EW5nn3DBw\n\n📋 Детали и ТЗ:\n10:00-15:00 Осмотр дом Мельникова после реставрации Локация: 3. улица Воздвиженка, 5/25с1 + \nКривоарбатский пер., 8, стр. 1 ТЗ https://disk.yandex.ru/i/Rh9L_EW5nn3DBw",
+      "location": "улица Воздвиженка, 5/25с1 +",
+      "urls": [
+        "https://disk.yandex.ru/i/Rh9L_EW5nn3DBw"
+      ],
       "start_time": "10:00",
-      "end_time": "17:00",
+      "end_time": "15:00",
       "is_all_day": false,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -10697,7 +10758,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "64",
+      "row": "66",
       "sheet": "декабрь 2026"
     },
     {
@@ -10716,7 +10777,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "64",
+      "row": "66",
       "sheet": "декабрь 2026"
     },
     {
@@ -10733,7 +10794,26 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "64",
+      "row": "66",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "ac6f2e12f7eb362e@yandex-ag",
+      "date": "2026-12-02",
+      "person_key": "dima",
+      "person_name": "Дмитрий Беляев",
+      "full_text": "Подрезать видео для Сит. центра https://disk.yandex.ru/i/oE3Oo57-wBjThA",
+      "title": "Подрезать видео для Сит. центра",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/oE3Oo57-wBjThA\n\n📋 Детали и ТЗ:\nПодрезать видео для Сит. центра https://disk.yandex.ru/i/oE3Oo57-wBjThA",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/oE3Oo57-wBjThA"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "66",
       "sheet": "декабрь 2026"
     },
     {
@@ -10752,7 +10832,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -10769,7 +10849,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "61",
+      "row": "63",
       "sheet": "декабрь 2026"
     },
     {
@@ -10786,7 +10866,24 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "61",
+      "row": "63",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "0ae484407e40b9b9@yandex-ag",
+      "date": "2026-12-03",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Обработка и сдача сов до 15:00",
+      "title": "Обработка и сдача сов",
+      "deadline": "до 15:00",
+      "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nОбработка и сдача сов до 15:00",
+      "location": "",
+      "urls": [],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "is_all_day": false,
+      "row": "63",
       "sheet": "декабрь 2026"
     },
     {
@@ -10803,7 +10900,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -10820,7 +10917,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -10837,7 +10934,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "60",
       "sheet": "декабрь 2026"
     },
     {
@@ -10854,7 +10951,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "60",
       "sheet": "декабрь 2026"
     },
     {
@@ -10871,24 +10968,26 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "61",
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "ce116e475226dcec@yandex-ag",
+      "uid": "9e096ac12715d61b@yandex-ag",
       "date": "2026-12-04",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "Обработка и сдача фото сов до 15:00",
-      "title": "Обработка и сдача фото сов",
-      "deadline": "до 15:00",
-      "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nОбработка и сдача фото сов до 15:00",
+      "full_text": "10:00-12:00 реставратор елочных игрушек (Летников/Истории) https://disk.yandex.ru/i/45GhflelkDFUyg",
+      "title": "реставратор елочных игрушек (Летников/Истории)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/45GhflelkDFUyg\n\n📋 Детали и ТЗ:\n10:00-12:00 реставратор елочных игрушек (Летников/Истории) https://disk.yandex.ru/i/45GhflelkDFUyg",
       "location": "",
-      "urls": [],
-      "start_time": "13:00",
-      "end_time": "15:00",
+      "urls": [
+        "https://disk.yandex.ru/i/45GhflelkDFUyg"
+      ],
+      "start_time": "10:00",
+      "end_time": "12:00",
       "is_all_day": false,
-      "row": "59",
+      "row": "60",
       "sheet": "декабрь 2026"
     },
     {
@@ -10905,7 +11004,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "57",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -10922,7 +11021,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "57",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -10939,7 +11038,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -10956,7 +11055,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -10975,7 +11074,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "53",
+      "row": "54",
       "sheet": "декабрь 2026"
     },
     {
@@ -10992,7 +11091,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "53",
+      "row": "54",
       "sheet": "декабрь 2026"
     },
     {
@@ -11009,7 +11108,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "53",
+      "row": "54",
       "sheet": "декабрь 2026"
     },
     {
@@ -11026,7 +11125,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "50",
+      "row": "51",
       "sheet": "декабрь 2026"
     },
     {
@@ -11043,6 +11142,25 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "51",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "3bc2784078ec8b1c@yandex-ag",
+      "date": "2026-12-08",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "13:00-14:30 книжный проект ReBooks  Локация: 3)  Твардовского 8к3 https://disk.yandex.ru/i/m5yva68yueqe1Q",
+      "title": "книжный проект ReBooks",
+      "deadline": "",
+      "description": "📍 Адрес: Твардовского 8к3\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A2%D0%B2%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%208%D0%BA3\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A2%D0%B2%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%208%D0%BA3\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/m5yva68yueqe1Q\n\n📋 Детали и ТЗ:\n13:00-14:30 книжный проект ReBooks  Локация: 3)  Твардовского 8к3 https://disk.yandex.ru/i/m5yva68yueqe1Q",
+      "location": "Твардовского 8к3",
+      "urls": [
+        "https://disk.yandex.ru/i/m5yva68yueqe1Q"
+      ],
+      "start_time": "13:00",
+      "end_time": "14:30",
+      "is_all_day": false,
       "row": "50",
       "sheet": "декабрь 2026"
     },
@@ -11062,7 +11180,7 @@
       "start_time": "14:00",
       "end_time": "16:00",
       "is_all_day": false,
-      "row": "50",
+      "row": "51",
       "sheet": "декабрь 2026"
     },
     {
