@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:19:07.491958",
+  "updated_at": "2026-12-03T14:39:36.831042",
   "events_by_person": {
     "misha": [
       {
@@ -759,12 +759,14 @@
         "date": "2026-12-03",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ",
+        "full_text": "15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ  https://disk.yandex.ru/i/rTE_WAgJGlVZUg",
         "title": "ФОТО мероприятие Ситцентр АГ",
         "deadline": "",
-        "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n📋 Детали и ТЗ:\n15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ",
+        "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/rTE_WAgJGlVZUg\n\n📋 Детали и ТЗ:\n15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ  https://disk.yandex.ru/i/rTE_WAgJGlVZUg",
         "location": "мэрия",
-        "urls": [],
+        "urls": [
+          "https://disk.yandex.ru/i/rTE_WAgJGlVZUg"
+        ],
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
@@ -895,6 +897,23 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "f5b3049d0bae08be@yandex-ag",
+        "date": "2026-12-09",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "11.30 ФОТО мусоровоз Профессии большлго города \nЛоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\"). \nТЗ:",
+        "title": "ФОТО мусоровоз Профессии большлго города",
+        "deadline": "",
+        "description": "📍 Адрес: Лоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\")\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9B%D0%BE%D0%B0%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%3A%20%D1%83%D0%BB.%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%2C%20%D0%B4.22%D0%90%2C%20%D1%81%D1%82%D1%80.2%20%28%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%20%D1%8D%D0%BA%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%90%D0%9E%20%22%D0%AD%D0%BA%D0%BE%D1%82%D0%B5%D1%85%D0%BF%D1%80%D0%BE%D0%BC%22%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9B%D0%BE%D0%B0%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%3A%20%D1%83%D0%BB.%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%2C%20%D0%B4.22%D0%90%2C%20%D1%81%D1%82%D1%80.2%20%28%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%20%D1%8D%D0%BA%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%90%D0%9E%20%22%D0%AD%D0%BA%D0%BE%D1%82%D0%B5%D1%85%D0%BF%D1%80%D0%BE%D0%BC%22%29\n\n📋 Детали и ТЗ:\n11.30 ФОТО мусоровоз Профессии большлго города \nЛоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\"). \nТЗ:",
+        "location": "Лоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\")",
+        "urls": [],
+        "start_time": "11:30",
+        "end_time": "14:00",
+        "is_all_day": false,
+        "row": "49",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "64183bbfb4290d93@yandex-ag",
         "date": "2026-12-11",
         "person_key": "misha",
@@ -926,6 +945,23 @@
         "end_time": "12:00",
         "is_all_day": false,
         "row": "35",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "ed1870988b4c80ff@yandex-ag",
+        "date": "2026-12-16",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Обработка и сдача АГ Детям до 12:00",
+        "title": "Обработка и сдача АГ Детям",
+        "deadline": "до 12:00",
+        "description": "⏳ Срок сдачи: до 12:00\n\n📋 Детали и ТЗ:\nОбработка и сдача АГ Детям до 12:00",
+        "location": "",
+        "urls": [],
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "is_all_day": false,
+        "row": "33",
         "sheet": "декабрь 2026"
       },
       {
@@ -1962,22 +1998,39 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "d3463550f1c3f205@yandex-ag",
+        "uid": "29b7340e922424a0@yandex-ag",
         "date": "2026-12-08",
         "person_key": "tanya",
         "person_name": "Таня",
-        "full_text": "Обработка и сдача ФотоПроект ДО 16:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
+        "full_text": "Обработка и сдача ФотоПроект ДО 18:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
         "title": "Обработка и сдача ФотоПроект  \"Волшебный шар\"",
-        "deadline": "до 16:00",
-        "description": "⏳ Срок сдачи: до 16:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/eH-2MvuEgVOdtA\n\n📋 Детали и ТЗ:\nОбработка и сдача ФотоПроект ДО 16:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
+        "deadline": "до 18:00",
+        "description": "⏳ Срок сдачи: до 18:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/eH-2MvuEgVOdtA\n\n📋 Детали и ТЗ:\nОбработка и сдача ФотоПроект ДО 18:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
         "location": "",
         "urls": [
           "https://disk.yandex.ru/i/eH-2MvuEgVOdtA"
         ],
-        "start_time": "14:00",
-        "end_time": "16:00",
+        "start_time": "16:00",
+        "end_time": "18:00",
         "is_all_day": false,
         "row": "52",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "27b2805257d3c5b4@yandex-ag",
+        "date": "2026-12-09",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "Обработка и сдача книжный проект до 11:00",
+        "title": "Обработка и сдача книжный проект",
+        "deadline": "до 11:00",
+        "description": "⏳ Срок сдачи: до 11:00\n\n📋 Детали и ТЗ:\nОбработка и сдача книжный проект до 11:00",
+        "location": "",
+        "urls": [],
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "is_all_day": false,
+        "row": "49",
         "sheet": "декабрь 2026"
       },
       {
@@ -3937,12 +3990,14 @@
         "date": "2026-12-03",
         "person_key": "dima",
         "person_name": "Дмитрий Беляев",
-        "full_text": "15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗ",
+        "full_text": "15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗhttps://disk.yandex.ru/i/rTE_WAgJGlVZUg",
         "title": "ВИДЕО мероприятие ситцентр АГ",
         "deadline": "",
-        "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n📋 Детали и ТЗ:\n15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗ",
+        "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/rTE_WAgJGlVZUg\n\n📋 Детали и ТЗ:\n15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗhttps://disk.yandex.ru/i/rTE_WAgJGlVZUg",
         "location": "мэрия",
-        "urls": [],
+        "urls": [
+          "https://disk.yandex.ru/i/rTE_WAgJGlVZUg"
+        ],
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
@@ -3984,16 +4039,18 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "07ecf3e941caf313@yandex-ag",
+        "uid": "0913592486ef84c6@yandex-ag",
         "date": "2026-12-07",
         "person_key": "dima",
         "person_name": "Дмитрий Беляев",
-        "full_text": "Монтаж Ролик Волшебный шар (старт пульса)",
+        "full_text": "Монтаж Ролик Волшебный шар (старт пульса) https://disk.yandex.ru/i/y52RrQSe3gyVfA",
         "title": "Монтаж Ролик Волшебный шар (старт пульса)",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\nМонтаж Ролик Волшебный шар (старт пульса)",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/y52RrQSe3gyVfA\n\n📋 Детали и ТЗ:\nМонтаж Ролик Волшебный шар (старт пульса) https://disk.yandex.ru/i/y52RrQSe3gyVfA",
         "location": "",
-        "urls": [],
+        "urls": [
+          "https://disk.yandex.ru/i/y52RrQSe3gyVfA"
+        ],
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
@@ -7032,12 +7089,14 @@
       "date": "2026-12-03",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ",
+      "full_text": "15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ  https://disk.yandex.ru/i/rTE_WAgJGlVZUg",
       "title": "ФОТО мероприятие Ситцентр АГ",
       "deadline": "",
-      "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n📋 Детали и ТЗ:\n15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ",
+      "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/rTE_WAgJGlVZUg\n\n📋 Детали и ТЗ:\n15.30-18.00  ФОТО мероприятие Ситцентр АГ \nЛокация: мэрия \nТЗ  https://disk.yandex.ru/i/rTE_WAgJGlVZUg",
       "location": "мэрия",
-      "urls": [],
+      "urls": [
+        "https://disk.yandex.ru/i/rTE_WAgJGlVZUg"
+      ],
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
@@ -7049,12 +7108,14 @@
       "date": "2026-12-03",
       "person_key": "dima",
       "person_name": "Дмитрий Беляев",
-      "full_text": "15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗ",
+      "full_text": "15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗhttps://disk.yandex.ru/i/rTE_WAgJGlVZUg",
       "title": "ВИДЕО мероприятие ситцентр АГ",
       "deadline": "",
-      "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n📋 Детали и ТЗ:\n15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗ",
+      "description": "📍 Адрес: мэрия\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%BC%D1%8D%D1%80%D0%B8%D1%8F\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/rTE_WAgJGlVZUg\n\n📋 Детали и ТЗ:\n15.30-18.00  ВИДЕО мероприятие ситцентр АГ \nЛокация: мэрия \nТЗhttps://disk.yandex.ru/i/rTE_WAgJGlVZUg",
       "location": "мэрия",
-      "urls": [],
+      "urls": [
+        "https://disk.yandex.ru/i/rTE_WAgJGlVZUg"
+      ],
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
@@ -7287,16 +7348,18 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "07ecf3e941caf313@yandex-ag",
+      "uid": "0913592486ef84c6@yandex-ag",
       "date": "2026-12-07",
       "person_key": "dima",
       "person_name": "Дмитрий Беляев",
-      "full_text": "Монтаж Ролик Волшебный шар (старт пульса)",
+      "full_text": "Монтаж Ролик Волшебный шар (старт пульса) https://disk.yandex.ru/i/y52RrQSe3gyVfA",
       "title": "Монтаж Ролик Волшебный шар (старт пульса)",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nМонтаж Ролик Волшебный шар (старт пульса)",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/y52RrQSe3gyVfA\n\n📋 Детали и ТЗ:\nМонтаж Ролик Волшебный шар (старт пульса) https://disk.yandex.ru/i/y52RrQSe3gyVfA",
       "location": "",
-      "urls": [],
+      "urls": [
+        "https://disk.yandex.ru/i/y52RrQSe3gyVfA"
+      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
@@ -7393,20 +7456,20 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "d3463550f1c3f205@yandex-ag",
+      "uid": "29b7340e922424a0@yandex-ag",
       "date": "2026-12-08",
       "person_key": "tanya",
       "person_name": "Таня",
-      "full_text": "Обработка и сдача ФотоПроект ДО 16:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
+      "full_text": "Обработка и сдача ФотоПроект ДО 18:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
       "title": "Обработка и сдача ФотоПроект  \"Волшебный шар\"",
-      "deadline": "до 16:00",
-      "description": "⏳ Срок сдачи: до 16:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/eH-2MvuEgVOdtA\n\n📋 Детали и ТЗ:\nОбработка и сдача ФотоПроект ДО 16:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
+      "deadline": "до 18:00",
+      "description": "⏳ Срок сдачи: до 18:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/eH-2MvuEgVOdtA\n\n📋 Детали и ТЗ:\nОбработка и сдача ФотоПроект ДО 18:00 \"Волшебный шар\" https://disk.yandex.ru/i/eH-2MvuEgVOdtA",
       "location": "",
       "urls": [
         "https://disk.yandex.ru/i/eH-2MvuEgVOdtA"
       ],
-      "start_time": "14:00",
-      "end_time": "16:00",
+      "start_time": "16:00",
+      "end_time": "18:00",
       "is_all_day": false,
       "row": "52",
       "sheet": "декабрь 2026"
@@ -7442,6 +7505,40 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "49",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "27b2805257d3c5b4@yandex-ag",
+      "date": "2026-12-09",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "Обработка и сдача книжный проект до 11:00",
+      "title": "Обработка и сдача книжный проект",
+      "deadline": "до 11:00",
+      "description": "⏳ Срок сдачи: до 11:00\n\n📋 Детали и ТЗ:\nОбработка и сдача книжный проект до 11:00",
+      "location": "",
+      "urls": [],
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "is_all_day": false,
+      "row": "49",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "f5b3049d0bae08be@yandex-ag",
+      "date": "2026-12-09",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "11.30 ФОТО мусоровоз Профессии большлго города \nЛоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\"). \nТЗ:",
+      "title": "ФОТО мусоровоз Профессии большлго города",
+      "deadline": "",
+      "description": "📍 Адрес: Лоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\")\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9B%D0%BE%D0%B0%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%3A%20%D1%83%D0%BB.%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%2C%20%D0%B4.22%D0%90%2C%20%D1%81%D1%82%D1%80.2%20%28%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%20%D1%8D%D0%BA%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%90%D0%9E%20%22%D0%AD%D0%BA%D0%BE%D1%82%D0%B5%D1%85%D0%BF%D1%80%D0%BE%D0%BC%22%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9B%D0%BE%D0%B0%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%3A%20%D1%83%D0%BB.%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%2C%20%D0%B4.22%D0%90%2C%20%D1%81%D1%82%D1%80.2%20%28%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%20%D1%8D%D0%BA%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%90%D0%9E%20%22%D0%AD%D0%BA%D0%BE%D1%82%D0%B5%D1%85%D0%BF%D1%80%D0%BE%D0%BC%22%29\n\n📋 Детали и ТЗ:\n11.30 ФОТО мусоровоз Профессии большлго города \nЛоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\"). \nТЗ:",
+      "location": "Лоакация: ул.Подольских курсантов, д.22А, стр.2 (ориентир экоцентр АО \"Экотехпром\")",
+      "urls": [],
+      "start_time": "11:30",
+      "end_time": "14:00",
+      "is_all_day": false,
       "row": "49",
       "sheet": "декабрь 2026"
     },
@@ -7720,6 +7817,23 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "33",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "ed1870988b4c80ff@yandex-ag",
+      "date": "2026-12-16",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Обработка и сдача АГ Детям до 12:00",
+      "title": "Обработка и сдача АГ Детям",
+      "deadline": "до 12:00",
+      "description": "⏳ Срок сдачи: до 12:00\n\n📋 Детали и ТЗ:\nОбработка и сдача АГ Детям до 12:00",
+      "location": "",
+      "urls": [],
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "is_all_day": false,
       "row": "33",
       "sheet": "декабрь 2026"
     },
