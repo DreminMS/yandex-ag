@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:39:36.831042",
+  "updated_at": "2026-12-04T08:53:40.929372",
   "events_by_person": {
     "misha": [
       {
@@ -928,6 +928,23 @@
         "end_time": "21:00",
         "is_all_day": false,
         "row": "45",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "bdc4d9eb996e809a@yandex-ag",
+        "date": "2026-12-12",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Фото премия  18:30-21:00",
+        "title": "Фото премия",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nФото премия  18:30-21:00",
+        "location": "",
+        "urls": [],
+        "start_time": "18:30",
+        "end_time": "21:00",
+        "is_all_day": false,
+        "row": "43",
         "sheet": "декабрь 2026"
       },
       {
@@ -7641,6 +7658,23 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "43",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "bdc4d9eb996e809a@yandex-ag",
+      "date": "2026-12-12",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Фото премия  18:30-21:00",
+      "title": "Фото премия",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nФото премия  18:30-21:00",
+      "location": "",
+      "urls": [],
+      "start_time": "18:30",
+      "end_time": "21:00",
+      "is_all_day": false,
       "row": "43",
       "sheet": "декабрь 2026"
     },
