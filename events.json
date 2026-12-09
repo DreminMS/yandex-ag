@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:22:35.472720",
+  "updated_at": "2026-12-09T17:41:37.889891",
   "events_by_person": {
     "misha": [
       {
@@ -3402,6 +3402,59 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "86152765500fac9c@yandex-ag",
+        "date": "2026-12-11",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Титры поставить на водолаза https://disk.yandex.ru/i/GPMp99-Keou8vg",
+        "title": "Титры поставить на водолаза",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/GPMp99-Keou8vg\n\n📋 Детали и ТЗ:\nТитры поставить на водолаза https://disk.yandex.ru/i/GPMp99-Keou8vg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/GPMp99-Keou8vg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "50",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "d500434b18cede60@yandex-ag",
+        "date": "2026-12-11",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Виджеты:  \n1) Профессии большого города  (на голосование) \n2) Обезьяны \n3)  Новый год????  ГОлосование тут уточнить \n4)  Фигурситы с 16.12 \nТизер-гифка на водолаза",
+        "title": "Виджеты",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nВиджеты:  \n1) Профессии большого города  (на голосование) \n2) Обезьяны \n3)  Новый год????  ГОлосование тут уточнить \n4)  Фигурситы с 16.12 \nТизер-гифка на водолаза",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "51",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "1ceb1f94c5f5ebda@yandex-ag",
+        "date": "2026-12-14",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Анимация кнопок",
+        "title": "Анимация кнопок",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nАнимация кнопок",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "42",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "955ab128e1d80662@yandex-ag",
         "date": "2026-12-16",
         "person_key": "ilya",
@@ -4428,6 +4481,23 @@
         "end_time": null,
         "is_all_day": true,
         "row": "50",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "e6700815be030058@yandex-ag",
+        "date": "2026-12-11",
+        "person_key": "dima",
+        "person_name": "Дмитрий Беляев",
+        "full_text": "Тизер -гифка для слухача",
+        "title": "Тизер -гифка для слухача",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nТизер -гифка для слухача",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "51",
         "sheet": "декабрь 2026"
       },
       {
@@ -8251,6 +8321,42 @@
       "sheet": "декабрь 2026"
     },
     {
+      "uid": "86152765500fac9c@yandex-ag",
+      "date": "2026-12-11",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Титры поставить на водолаза https://disk.yandex.ru/i/GPMp99-Keou8vg",
+      "title": "Титры поставить на водолаза",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/GPMp99-Keou8vg\n\n📋 Детали и ТЗ:\nТитры поставить на водолаза https://disk.yandex.ru/i/GPMp99-Keou8vg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/GPMp99-Keou8vg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "50",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "d500434b18cede60@yandex-ag",
+      "date": "2026-12-11",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Виджеты:  \n1) Профессии большого города  (на голосование) \n2) Обезьяны \n3)  Новый год????  ГОлосование тут уточнить \n4)  Фигурситы с 16.12 \nТизер-гифка на водолаза",
+      "title": "Виджеты",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nВиджеты:  \n1) Профессии большого города  (на голосование) \n2) Обезьяны \n3)  Новый год????  ГОлосование тут уточнить \n4)  Фигурситы с 16.12 \nТизер-гифка на водолаза",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "51",
+      "sheet": "декабрь 2026"
+    },
+    {
       "uid": "e4c4fe602e64304a@yandex-ag",
       "date": "2026-12-11",
       "person_key": "dima",
@@ -8265,6 +8371,23 @@
       "end_time": null,
       "is_all_day": true,
       "row": "50",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "e6700815be030058@yandex-ag",
+      "date": "2026-12-11",
+      "person_key": "dima",
+      "person_name": "Дмитрий Беляев",
+      "full_text": "Тизер -гифка для слухача",
+      "title": "Тизер -гифка для слухача",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nТизер -гифка для слухача",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "51",
       "sheet": "декабрь 2026"
     },
     {
@@ -8403,6 +8526,23 @@
       "end_time": null,
       "is_all_day": true,
       "row": "46",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "1ceb1f94c5f5ebda@yandex-ag",
+      "date": "2026-12-14",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Анимация кнопок",
+      "title": "Анимация кнопок",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nАнимация кнопок",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "42",
       "sheet": "декабрь 2026"
     },
     {
