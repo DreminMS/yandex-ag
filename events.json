@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:24:37.291526",
+  "updated_at": "2026-12-11T01:13:05.245448",
   "events_by_person": {
     "misha": [
       {
@@ -734,7 +734,7 @@
         "start_time": "10:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -751,7 +751,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "79",
+        "row": "81",
         "sheet": "декабрь 2026"
       },
       {
@@ -770,7 +770,7 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -789,7 +789,7 @@
         "start_time": "10:00",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "72",
+        "row": "74",
         "sheet": "декабрь 2026"
       },
       {
@@ -806,7 +806,7 @@
         "start_time": "14:00",
         "end_time": "16:00",
         "is_all_day": false,
-        "row": "73",
+        "row": "75",
         "sheet": "декабрь 2026"
       },
       {
@@ -823,7 +823,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "74",
+        "row": "76",
         "sheet": "декабрь 2026"
       },
       {
@@ -840,7 +840,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -857,7 +857,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "68",
+        "row": "70",
         "sheet": "декабрь 2026"
       },
       {
@@ -876,7 +876,7 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -893,7 +893,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -912,7 +912,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -929,7 +929,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "61",
+        "row": "63",
         "sheet": "декабрь 2026"
       },
       {
@@ -946,7 +946,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -965,7 +965,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "58",
+        "row": "60",
         "sheet": "декабрь 2026"
       },
       {
@@ -984,7 +984,7 @@
         "start_time": "11:30",
         "end_time": "14:00",
         "is_all_day": false,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -1001,7 +1001,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "54",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -1020,7 +1020,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -1037,24 +1037,26 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "50",
+        "row": "52",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "64183bbfb4290d93@yandex-ag",
+        "uid": "a31f63099d28a9af@yandex-ag",
         "date": "2026-12-11",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "Фото премия  18:30-21:00",
-        "title": "Фото премия",
+        "full_text": "18:00-20:00 ФОТО проемия Дженирэйшн 2026 (троепольская)  \nЛокация:  Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18. \nТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ",
+        "title": "ФОТО проемия Дженирэйшн 2026 (троепольская)",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\nФото премия  18:30-21:00",
-        "location": "",
-        "urls": [],
-        "start_time": "18:30",
-        "end_time": "21:00",
+        "description": "📍 Адрес: Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1%20%22%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%B4%D0%BE%D0%BC%22%2C%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%202-%D1%8F%20%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2012%D1%8118\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1%20%22%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%B4%D0%BE%D0%BC%22%2C%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%202-%D1%8F%20%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2012%D1%8118\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ\n\n📋 Детали и ТЗ:\n18:00-20:00 ФОТО проемия Дженирэйшн 2026 (троепольская)  \nЛокация:  Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18. \nТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ",
+        "location": "Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18",
+        "urls": [
+          "https://disk.yandex.ru/i/k-3BCAbWJIpgfQ"
+        ],
+        "start_time": "18:00",
+        "end_time": "20:00",
         "is_all_day": false,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -1062,18 +1064,18 @@
         "date": "2026-12-12",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "18:30-21:00 ФОТО премия Рунета \nЛокация: \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
+        "full_text": "18:30-21:00 ФОТО премия Рунета \nЛокация:  3.  Кластер «Ломоносов» (Раменский бульвар, д. 1) \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
         "title": "ФОТО премия Рунета",
         "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g\n\n📋 Детали и ТЗ:\n18:30-21:00 ФОТО премия Рунета \nЛокация: \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
-        "location": "",
+        "description": "📍 Адрес: Кластер «Ломоносов» (Раменский бульвар, д. 1)\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%C2%AB%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%C2%BB%20%28%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%20%D0%B4.%201%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%C2%AB%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%C2%BB%20%28%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%20%D0%B4.%201%29\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g\n\n📋 Детали и ТЗ:\n18:30-21:00 ФОТО премия Рунета \nЛокация:  3.  Кластер «Ломоносов» (Раменский бульвар, д. 1) \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
+        "location": "Кластер «Ломоносов» (Раменский бульвар, д. 1)",
         "urls": [
           "https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g"
         ],
         "start_time": "18:30",
         "end_time": "21:00",
         "is_all_day": false,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -1090,7 +1092,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -1107,24 +1109,26 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "43",
+        "row": "45",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "db4ac8a6de443f76@yandex-ag",
+        "uid": "e1d7b3b2f3b0389c@yandex-ag",
         "date": "2026-12-15",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "11.00-12.00 Съемка мероприятия АГ детям \nТЗ:",
+        "full_text": "10.30-13.30 Съемка мероприятия АГ детям \nЛОкация: Мэрия, Вознесенский \nТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA",
         "title": "Съемка мероприятия АГ детям",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\n11.00-12.00 Съемка мероприятия АГ детям \nТЗ:",
-        "location": "",
-        "urls": [],
-        "start_time": "11:00",
-        "end_time": "12:00",
+        "description": "📍 Адрес: Мэрия, Вознесенский\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9C%D1%8D%D1%80%D0%B8%D1%8F%2C%20%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9C%D1%8D%D1%80%D0%B8%D1%8F%2C%20%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA\n\n📋 Детали и ТЗ:\n10.30-13.30 Съемка мероприятия АГ детям \nЛОкация: Мэрия, Вознесенский \nТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA",
+        "location": "Мэрия, Вознесенский",
+        "urls": [
+          "https://disk.yandex.ru/i/5ibzIoztgZL4fA"
+        ],
+        "start_time": "10:30",
+        "end_time": "13:30",
         "is_all_day": false,
-        "row": "37",
+        "row": "39",
         "sheet": "декабрь 2026"
       },
       {
@@ -1141,7 +1145,77 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "39",
+        "row": "41",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "1991b6352abcb20c@yandex-ag",
+        "date": "2026-12-16",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "17:00-19:00 ФотоПроект Трамплин на Воробьевых горах",
+        "title": "ФотоПроект Трамплин на Воробьевых горах",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\n17:00-19:00 ФотоПроект Трамплин на Воробьевых горах",
+        "location": "",
+        "urls": [],
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "is_all_day": false,
+        "row": "36",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "f155748d7717c6f9@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Обработка и сдача Ёлки",
+        "title": "Обработка и сдача Ёлки",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nОбработка и сдача Ёлки",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "32",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "c8f63f10166692e2@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Обработка и сдача трамплин на Воробевых горах",
+        "title": "Обработка и сдача трамплин на Воробевых горах",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nОбработка и сдача трамплин на Воробевых горах",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "33",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "c29a94e192c38aaf@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "title": "Фото Елки (ВЕЧЕР!)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "34",
         "sheet": "декабрь 2026"
       },
       {
@@ -1415,7 +1489,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "110",
+        "row": "112",
         "sheet": "декабрь 2026"
       },
       {
@@ -2045,7 +2119,7 @@
         "start_time": "09:50",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -2064,7 +2138,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "83",
+        "row": "85",
         "sheet": "декабрь 2026"
       },
       {
@@ -2083,7 +2157,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "79",
+        "row": "81",
         "sheet": "декабрь 2026"
       },
       {
@@ -2100,7 +2174,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "80",
+        "row": "82",
         "sheet": "декабрь 2026"
       },
       {
@@ -2119,7 +2193,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -2136,7 +2210,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "72",
+        "row": "74",
         "sheet": "декабрь 2026"
       },
       {
@@ -2155,7 +2229,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -2174,7 +2248,7 @@
         "start_time": "13:00",
         "end_time": "14:30",
         "is_all_day": false,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -2193,7 +2267,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "61",
+        "row": "63",
         "sheet": "декабрь 2026"
       },
       {
@@ -2212,7 +2286,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "58",
+        "row": "60",
         "sheet": "декабрь 2026"
       },
       {
@@ -2229,7 +2303,7 @@
         "start_time": "09:00",
         "end_time": "11:00",
         "is_all_day": false,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -2246,7 +2320,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "54",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -2265,7 +2339,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -2284,7 +2358,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -2301,7 +2375,7 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "50",
+        "row": "52",
         "sheet": "декабрь 2026"
       },
       {
@@ -2318,7 +2392,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "52",
+        "row": "54",
         "sheet": "декабрь 2026"
       },
       {
@@ -2335,7 +2409,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -2352,26 +2426,26 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "46",
+        "row": "48",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "8434e0afd9e36246@yandex-ag",
+        "uid": "a7f75388ae1739e0@yandex-ag",
         "date": "2026-12-14",
         "person_key": "tanya",
         "person_name": "Таня",
-        "full_text": "10.00 -12.00 ФОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
-        "title": "ФОТО Спасательная станция (Леьников)",
+        "full_text": "13.00-15.00 ОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
+        "title": "ОТО Спасательная станция (Леьников)",
         "deadline": "",
-        "description": "📍 Адрес: 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n🧭 Apple Карты: https://maps.apple.com/?q=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ\n\n📋 Детали и ТЗ:\n10.00 -12.00 ФОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
+        "description": "📍 Адрес: 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n🧭 Apple Карты: https://maps.apple.com/?q=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ\n\n📋 Детали и ТЗ:\n13.00-15.00 ОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
         "location": "3-я линия Хорошёвского Серебряного Бора, 135, стр. 2",
         "urls": [
           "https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ"
         ],
-        "start_time": "10:00",
-        "end_time": "12:00",
+        "start_time": "13:00",
+        "end_time": "15:00",
         "is_all_day": false,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -2388,7 +2462,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "43",
+        "row": "45",
         "sheet": "декабрь 2026"
       },
       {
@@ -2407,7 +2481,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "38",
+        "row": "40",
         "sheet": "декабрь 2026"
       },
       {
@@ -2424,7 +2498,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "39",
+        "row": "41",
         "sheet": "декабрь 2026"
       },
       {
@@ -2443,7 +2517,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "35",
+        "row": "37",
         "sheet": "декабрь 2026"
       },
       {
@@ -2462,6 +2536,25 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
+        "row": "36",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "4168b4e01d9a1825@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "title": "Фото Елки (ВЕЧЕР!)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
         "row": "34",
         "sheet": "декабрь 2026"
       },
@@ -2479,7 +2572,43 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "32",
+        "row": "33",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "6ecdbc2465d1922b@yandex-ag",
+        "date": "2026-12-18",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "title": "Фото Елки (ВЕЧЕР!)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "29",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "d6cc80d4de107545@yandex-ag",
+        "date": "2026-12-18",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "Обработка и сдача ФОТО Ёлки",
+        "title": "Обработка и сдача ФОТО Ёлки",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nОбработка и сдача ФОТО Ёлки",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "30",
         "sheet": "декабрь 2026"
       },
       {
@@ -3264,7 +3393,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -3281,7 +3410,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "79",
+        "row": "81",
         "sheet": "декабрь 2026"
       },
       {
@@ -3298,7 +3427,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -3315,7 +3444,7 @@
         "start_time": "10:00",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "76",
+        "row": "78",
         "sheet": "декабрь 2026"
       },
       {
@@ -3332,7 +3461,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "72",
+        "row": "74",
         "sheet": "декабрь 2026"
       },
       {
@@ -3349,7 +3478,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -3366,7 +3495,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "68",
+        "row": "70",
         "sheet": "декабрь 2026"
       },
       {
@@ -3383,7 +3512,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -3400,7 +3529,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -3417,7 +3546,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -3434,7 +3563,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "54",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -3453,7 +3582,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "50",
+        "row": "52",
         "sheet": "декабрь 2026"
       },
       {
@@ -3472,7 +3601,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -3489,7 +3618,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -3506,7 +3635,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "34",
+        "row": "36",
         "sheet": "декабрь 2026"
       },
       {
@@ -3523,7 +3652,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "32",
+        "row": "33",
         "sheet": "декабрь 2026"
       },
       {
@@ -4323,7 +4452,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -4342,7 +4471,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "79",
+        "row": "81",
         "sheet": "декабрь 2026"
       },
       {
@@ -4359,7 +4488,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "80",
+        "row": "82",
         "sheet": "декабрь 2026"
       },
       {
@@ -4378,7 +4507,7 @@
         "start_time": "09:00",
         "end_time": "11:00",
         "is_all_day": false,
-        "row": "76",
+        "row": "78",
         "sheet": "декабрь 2026"
       },
       {
@@ -4397,7 +4526,7 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -4414,7 +4543,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "72",
+        "row": "74",
         "sheet": "декабрь 2026"
       },
       {
@@ -4431,7 +4560,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "73",
+        "row": "75",
         "sheet": "декабрь 2026"
       },
       {
@@ -4450,7 +4579,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -4467,7 +4596,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -4484,7 +4613,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -4503,7 +4632,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "54",
+        "row": "56",
         "sheet": "декабрь 2026"
       },
       {
@@ -4520,7 +4649,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "50",
+        "row": "52",
         "sheet": "декабрь 2026"
       },
       {
@@ -4537,7 +4666,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -4554,7 +4683,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -4571,7 +4700,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "46",
+        "row": "48",
         "sheet": "декабрь 2026"
       },
       {
@@ -4588,7 +4717,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -4605,24 +4734,26 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "39",
+        "row": "41",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "529c9fea887493d6@yandex-ag",
+        "uid": "721a40e77cb194ee@yandex-ag",
         "date": "2026-12-15",
         "person_key": "dima",
         "person_name": "Дмитрий Беляев",
-        "full_text": "11.00-12.00 ВИДЕО мероприятия АГ детям \nТЗ:",
+        "full_text": "10.30-13.30 ВИДЕО мероприятия АГ детям \nТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ",
         "title": "ВИДЕО мероприятия АГ детям",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\n11.00-12.00 ВИДЕО мероприятия АГ детям \nТЗ:",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ\n\n📋 Детали и ТЗ:\n10.30-13.30 ВИДЕО мероприятия АГ детям \nТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ",
         "location": "",
-        "urls": [],
-        "start_time": "11:00",
-        "end_time": "12:00",
+        "urls": [
+          "https://disk.yandex.ru/i/xM-nk4v9qsGnkQ"
+        ],
+        "start_time": "10:30",
+        "end_time": "13:30",
         "is_all_day": false,
-        "row": "37",
+        "row": "39",
         "sheet": "декабрь 2026"
       },
       {
@@ -4639,7 +4770,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "34",
+        "row": "36",
         "sheet": "декабрь 2026"
       },
       {
@@ -4673,7 +4804,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "29",
+        "row": "30",
         "sheet": "декабрь 2026"
       },
       {
@@ -5084,7 +5215,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "110",
+      "row": "112",
       "sheet": "декабрь 2026"
     },
     {
@@ -7448,7 +7579,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -7465,7 +7596,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -7484,7 +7615,7 @@
       "start_time": "09:50",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -7503,7 +7634,7 @@
       "start_time": "10:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -7522,7 +7653,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "83",
+      "row": "85",
       "sheet": "декабрь 2026"
     },
     {
@@ -7539,7 +7670,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "79",
+      "row": "81",
       "sheet": "декабрь 2026"
     },
     {
@@ -7558,7 +7689,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "79",
+      "row": "81",
       "sheet": "декабрь 2026"
     },
     {
@@ -7575,7 +7706,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "80",
+      "row": "82",
       "sheet": "декабрь 2026"
     },
     {
@@ -7592,7 +7723,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "79",
+      "row": "81",
       "sheet": "декабрь 2026"
     },
     {
@@ -7611,7 +7742,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "79",
+      "row": "81",
       "sheet": "декабрь 2026"
     },
     {
@@ -7628,7 +7759,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "80",
+      "row": "82",
       "sheet": "декабрь 2026"
     },
     {
@@ -7647,7 +7778,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -7664,7 +7795,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -7683,7 +7814,7 @@
       "start_time": "09:00",
       "end_time": "11:00",
       "is_all_day": false,
-      "row": "76",
+      "row": "78",
       "sheet": "декабрь 2026"
     },
     {
@@ -7700,7 +7831,7 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "76",
+      "row": "78",
       "sheet": "декабрь 2026"
     },
     {
@@ -7719,7 +7850,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -7738,7 +7869,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -7755,7 +7886,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "72",
+      "row": "74",
       "sheet": "декабрь 2026"
     },
     {
@@ -7772,7 +7903,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "72",
+      "row": "74",
       "sheet": "декабрь 2026"
     },
     {
@@ -7789,7 +7920,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "72",
+      "row": "74",
       "sheet": "декабрь 2026"
     },
     {
@@ -7806,7 +7937,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "73",
+      "row": "75",
       "sheet": "декабрь 2026"
     },
     {
@@ -7825,7 +7956,7 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "72",
+      "row": "74",
       "sheet": "декабрь 2026"
     },
     {
@@ -7842,7 +7973,7 @@
       "start_time": "14:00",
       "end_time": "16:00",
       "is_all_day": false,
-      "row": "73",
+      "row": "75",
       "sheet": "декабрь 2026"
     },
     {
@@ -7859,7 +7990,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "74",
+      "row": "76",
       "sheet": "декабрь 2026"
     },
     {
@@ -7876,7 +8007,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -7893,7 +8024,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -7910,7 +8041,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "68",
+      "row": "70",
       "sheet": "декабрь 2026"
     },
     {
@@ -7927,7 +8058,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "68",
+      "row": "70",
       "sheet": "декабрь 2026"
     },
     {
@@ -7946,7 +8077,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -7963,7 +8094,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -7982,7 +8113,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8001,7 +8132,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8018,7 +8149,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -8037,7 +8168,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8054,7 +8185,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "61",
+      "row": "63",
       "sheet": "декабрь 2026"
     },
     {
@@ -8071,7 +8202,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -8088,7 +8219,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8105,7 +8236,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8124,7 +8255,7 @@
       "start_time": "13:00",
       "end_time": "14:30",
       "is_all_day": false,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8143,7 +8274,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "61",
+      "row": "63",
       "sheet": "декабрь 2026"
     },
     {
@@ -8162,7 +8293,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "58",
+      "row": "60",
       "sheet": "декабрь 2026"
     },
     {
@@ -8181,7 +8312,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "58",
+      "row": "60",
       "sheet": "декабрь 2026"
     },
     {
@@ -8198,7 +8329,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8215,7 +8346,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8232,7 +8363,7 @@
       "start_time": "09:00",
       "end_time": "11:00",
       "is_all_day": false,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8251,7 +8382,7 @@
       "start_time": "11:30",
       "end_time": "14:00",
       "is_all_day": false,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8268,7 +8399,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "54",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -8287,7 +8418,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8304,7 +8435,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "54",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -8323,7 +8454,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8340,7 +8471,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "54",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -8359,7 +8490,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "54",
+      "row": "56",
       "sheet": "декабрь 2026"
     },
     {
@@ -8378,7 +8509,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8397,7 +8528,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "50",
+      "row": "52",
       "sheet": "декабрь 2026"
     },
     {
@@ -8416,7 +8547,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8433,7 +8564,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "50",
+      "row": "52",
       "sheet": "декабрь 2026"
     },
     {
@@ -8450,7 +8581,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8467,7 +8598,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "50",
+      "row": "52",
       "sheet": "декабрь 2026"
     },
     {
@@ -8484,7 +8615,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "50",
+      "row": "52",
       "sheet": "декабрь 2026"
     },
     {
@@ -8501,24 +8632,26 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "52",
+      "row": "54",
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "64183bbfb4290d93@yandex-ag",
+      "uid": "a31f63099d28a9af@yandex-ag",
       "date": "2026-12-11",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "Фото премия  18:30-21:00",
-      "title": "Фото премия",
+      "full_text": "18:00-20:00 ФОТО проемия Дженирэйшн 2026 (троепольская)  \nЛокация:  Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18. \nТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ",
+      "title": "ФОТО проемия Дженирэйшн 2026 (троепольская)",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nФото премия  18:30-21:00",
-      "location": "",
-      "urls": [],
-      "start_time": "18:30",
-      "end_time": "21:00",
+      "description": "📍 Адрес: Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1%20%22%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%B4%D0%BE%D0%BC%22%2C%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%202-%D1%8F%20%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2012%D1%8118\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%BB%D1%83%D0%B1%20%22%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%B4%D0%BE%D0%BC%22%2C%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%202-%D1%8F%20%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2012%D1%8118\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ\n\n📋 Детали и ТЗ:\n18:00-20:00 ФОТО проемия Дженирэйшн 2026 (троепольская)  \nЛокация:  Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18. \nТЗ: https://disk.yandex.ru/i/k-3BCAbWJIpgfQ",
+      "location": "Бизнес-клуб \"Кибердом\", г. Москва, 2-я Звенигородская улица, 12с18",
+      "urls": [
+        "https://disk.yandex.ru/i/k-3BCAbWJIpgfQ"
+      ],
+      "start_time": "18:00",
+      "end_time": "20:00",
       "is_all_day": false,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8535,7 +8668,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -8552,7 +8685,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -8560,18 +8693,18 @@
       "date": "2026-12-12",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "18:30-21:00 ФОТО премия Рунета \nЛокация: \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
+      "full_text": "18:30-21:00 ФОТО премия Рунета \nЛокация:  3.  Кластер «Ломоносов» (Раменский бульвар, д. 1) \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
       "title": "ФОТО премия Рунета",
       "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g\n\n📋 Детали и ТЗ:\n18:30-21:00 ФОТО премия Рунета \nЛокация: \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
-      "location": "",
+      "description": "📍 Адрес: Кластер «Ломоносов» (Раменский бульвар, д. 1)\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%C2%AB%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%C2%BB%20%28%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%20%D0%B4.%201%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%C2%AB%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%C2%BB%20%28%D0%A0%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%20%D0%B4.%201%29\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g\n\n📋 Детали и ТЗ:\n18:30-21:00 ФОТО премия Рунета \nЛокация:  3.  Кластер «Ломоносов» (Раменский бульвар, д. 1) \nТЗ: https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g",
+      "location": "Кластер «Ломоносов» (Раменский бульвар, д. 1)",
       "urls": [
         "https://disk.yandex.ru/i/r4TS0ClQ9SvJ_g"
       ],
       "start_time": "18:30",
       "end_time": "21:00",
       "is_all_day": false,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -8588,7 +8721,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "46",
+      "row": "48",
       "sheet": "декабрь 2026"
     },
     {
@@ -8605,7 +8738,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "46",
+      "row": "48",
       "sheet": "декабрь 2026"
     },
     {
@@ -8622,7 +8755,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "42",
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -8639,26 +8772,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "42",
-      "sheet": "декабрь 2026"
-    },
-    {
-      "uid": "8434e0afd9e36246@yandex-ag",
-      "date": "2026-12-14",
-      "person_key": "tanya",
-      "person_name": "Таня",
-      "full_text": "10.00 -12.00 ФОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
-      "title": "ФОТО Спасательная станция (Леьников)",
-      "deadline": "",
-      "description": "📍 Адрес: 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n🧭 Apple Карты: https://maps.apple.com/?q=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ\n\n📋 Детали и ТЗ:\n10.00 -12.00 ФОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
-      "location": "3-я линия Хорошёвского Серебряного Бора, 135, стр. 2",
-      "urls": [
-        "https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ"
-      ],
-      "start_time": "10:00",
-      "end_time": "12:00",
-      "is_all_day": false,
-      "row": "42",
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -8675,7 +8789,26 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "42",
+      "row": "44",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "a7f75388ae1739e0@yandex-ag",
+      "date": "2026-12-14",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "13.00-15.00 ОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
+      "title": "ОТО Спасательная станция (Леьников)",
+      "deadline": "",
+      "description": "📍 Адрес: 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n🧭 Apple Карты: https://maps.apple.com/?q=3-%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%91%D0%BE%D1%80%D0%B0%2C%20135%2C%20%D1%81%D1%82%D1%80.%202\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ\n\n📋 Детали и ТЗ:\n13.00-15.00 ОТО Спасательная станция (Леьников)  \nЛокация: 3. 3-я линия Хорошёвского Серебряного Бора, 135, стр. 2 \nТЗ: https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ",
+      "location": "3-я линия Хорошёвского Серебряного Бора, 135, стр. 2",
+      "urls": [
+        "https://disk.yandex.ru/i/Ww6GLGF-k4JCsQ"
+      ],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "is_all_day": false,
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -8692,7 +8825,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "43",
+      "row": "45",
       "sheet": "декабрь 2026"
     },
     {
@@ -8709,7 +8842,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "43",
+      "row": "45",
       "sheet": "декабрь 2026"
     },
     {
@@ -8728,7 +8861,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "38",
+      "row": "40",
       "sheet": "декабрь 2026"
     },
     {
@@ -8745,7 +8878,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -8762,41 +8895,45 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "41",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "e1d7b3b2f3b0389c@yandex-ag",
+      "date": "2026-12-15",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "10.30-13.30 Съемка мероприятия АГ детям \nЛОкация: Мэрия, Вознесенский \nТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA",
+      "title": "Съемка мероприятия АГ детям",
+      "deadline": "",
+      "description": "📍 Адрес: Мэрия, Вознесенский\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%9C%D1%8D%D1%80%D0%B8%D1%8F%2C%20%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%9C%D1%8D%D1%80%D0%B8%D1%8F%2C%20%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA\n\n📋 Детали и ТЗ:\n10.30-13.30 Съемка мероприятия АГ детям \nЛОкация: Мэрия, Вознесенский \nТЗ: https://disk.yandex.ru/i/5ibzIoztgZL4fA",
+      "location": "Мэрия, Вознесенский",
+      "urls": [
+        "https://disk.yandex.ru/i/5ibzIoztgZL4fA"
+      ],
+      "start_time": "10:30",
+      "end_time": "13:30",
+      "is_all_day": false,
       "row": "39",
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "db4ac8a6de443f76@yandex-ag",
-      "date": "2026-12-15",
-      "person_key": "misha",
-      "person_name": "Михаил Дремин",
-      "full_text": "11.00-12.00 Съемка мероприятия АГ детям \nТЗ:",
-      "title": "Съемка мероприятия АГ детям",
-      "deadline": "",
-      "description": "📋 Детали и ТЗ:\n11.00-12.00 Съемка мероприятия АГ детям \nТЗ:",
-      "location": "",
-      "urls": [],
-      "start_time": "11:00",
-      "end_time": "12:00",
-      "is_all_day": false,
-      "row": "37",
-      "sheet": "декабрь 2026"
-    },
-    {
-      "uid": "529c9fea887493d6@yandex-ag",
+      "uid": "721a40e77cb194ee@yandex-ag",
       "date": "2026-12-15",
       "person_key": "dima",
       "person_name": "Дмитрий Беляев",
-      "full_text": "11.00-12.00 ВИДЕО мероприятия АГ детям \nТЗ:",
+      "full_text": "10.30-13.30 ВИДЕО мероприятия АГ детям \nТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ",
       "title": "ВИДЕО мероприятия АГ детям",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\n11.00-12.00 ВИДЕО мероприятия АГ детям \nТЗ:",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ\n\n📋 Детали и ТЗ:\n10.30-13.30 ВИДЕО мероприятия АГ детям \nТЗ: https://disk.yandex.ru/i/xM-nk4v9qsGnkQ",
       "location": "",
-      "urls": [],
-      "start_time": "11:00",
-      "end_time": "12:00",
+      "urls": [
+        "https://disk.yandex.ru/i/xM-nk4v9qsGnkQ"
+      ],
+      "start_time": "10:30",
+      "end_time": "13:30",
       "is_all_day": false,
-      "row": "37",
+      "row": "39",
       "sheet": "декабрь 2026"
     },
     {
@@ -8813,7 +8950,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -8830,7 +8967,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "34",
+      "row": "36",
       "sheet": "декабрь 2026"
     },
     {
@@ -8847,7 +8984,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "34",
+      "row": "36",
       "sheet": "декабрь 2026"
     },
     {
@@ -8866,7 +9003,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "35",
+      "row": "37",
       "sheet": "декабрь 2026"
     },
     {
@@ -8885,6 +9022,95 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
+      "row": "36",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "1991b6352abcb20c@yandex-ag",
+      "date": "2026-12-16",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "17:00-19:00 ФотоПроект Трамплин на Воробьевых горах",
+      "title": "ФотоПроект Трамплин на Воробьевых горах",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\n17:00-19:00 ФотоПроект Трамплин на Воробьевых горах",
+      "location": "",
+      "urls": [],
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "is_all_day": false,
+      "row": "36",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "f155748d7717c6f9@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Обработка и сдача Ёлки",
+      "title": "Обработка и сдача Ёлки",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nОбработка и сдача Ёлки",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "32",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "c8f63f10166692e2@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Обработка и сдача трамплин на Воробевых горах",
+      "title": "Обработка и сдача трамплин на Воробевых горах",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nОбработка и сдача трамплин на Воробевых горах",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "33",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "c29a94e192c38aaf@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "title": "Фото Елки (ВЕЧЕР!)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "34",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "4168b4e01d9a1825@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "title": "Фото Елки (ВЕЧЕР!)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
       "row": "34",
       "sheet": "декабрь 2026"
     },
@@ -8902,7 +9128,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "32",
+      "row": "33",
       "sheet": "декабрь 2026"
     },
     {
@@ -8936,7 +9162,43 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "32",
+      "row": "33",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "6ecdbc2465d1922b@yandex-ag",
+      "date": "2026-12-18",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "title": "Фото Елки (ВЕЧЕР!)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "29",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "d6cc80d4de107545@yandex-ag",
+      "date": "2026-12-18",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "Обработка и сдача ФОТО Ёлки",
+      "title": "Обработка и сдача ФОТО Ёлки",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nОбработка и сдача ФОТО Ёлки",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "30",
       "sheet": "декабрь 2026"
     },
     {
@@ -8953,7 +9215,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "29",
+      "row": "30",
       "sheet": "декабрь 2026"
     },
     {
