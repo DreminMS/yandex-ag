@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:59:11.754104",
+  "updated_at": "2026-12-16T13:23:37.918013",
   "events_by_person": {
     "misha": [
       {
@@ -1185,6 +1185,25 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "c29a94e192c38aaf@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "title": "Фото Елки (ВЕЧЕР!)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "34",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "2b4d724e24483204@yandex-ag",
         "date": "2026-12-17",
         "person_key": "misha",
@@ -1221,6 +1240,23 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "e4190d85f2e9ba6b@yandex-ag",
+        "date": "2026-12-18",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Обработка фото Ёлок",
+        "title": "Обработка фото Ёлок",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nОбработка фото Ёлок",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "31",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "52c94c448882a6ff@yandex-ag",
         "date": "2026-12-19",
         "person_key": "misha",
@@ -1252,6 +1288,25 @@
         "end_time": null,
         "is_all_day": true,
         "row": "27",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "3624691f097bb0e3@yandex-ag",
+        "date": "2026-12-21",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "title": "Фото Елки (ВЕЧЕР!)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "24",
         "sheet": "декабрь 2026"
       },
       {
@@ -2578,25 +2633,6 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "4168b4e01d9a1825@yandex-ag",
-        "date": "2026-12-17",
-        "person_key": "tanya",
-        "person_name": "Таня",
-        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "title": "Фото Елки (ВЕЧЕР!)",
-        "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "location": "",
-        "urls": [
-          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
-        ],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
-        "row": "36",
-        "sheet": "декабрь 2026"
-      },
-      {
         "uid": "3d19610e5a01abd5@yandex-ag",
         "date": "2026-12-17",
         "person_key": "tanya",
@@ -2614,39 +2650,20 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "c7163394a8b429bd@yandex-ag",
+        "uid": "2d8283b13b7d1437@yandex-ag",
         "date": "2026-12-18",
         "person_key": "tanya",
         "person_name": "Таня",
-        "full_text": "Обработка и сдача ФОТО Ёлки + портреты ПБГ",
-        "title": "Обработка и сдача ФОТО Ёлки + портреты ПБГ",
+        "full_text": "портреты ПБГ",
+        "title": "портреты ПБГ",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\nОбработка и сдача ФОТО Ёлки + портреты ПБГ",
+        "description": "📋 Детали и ТЗ:\nпортреты ПБГ",
         "location": "",
         "urls": [],
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
         "row": "31",
-        "sheet": "декабрь 2026"
-      },
-      {
-        "uid": "b41c5e846f1b30d0@yandex-ag",
-        "date": "2026-12-21",
-        "person_key": "tanya",
-        "person_name": "Таня",
-        "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "title": "Фото Елки (ВЕЧЕР!)",
-        "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "location": "",
-        "urls": [
-          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
-        ],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
-        "row": "24",
         "sheet": "декабрь 2026"
       },
       {
@@ -9354,6 +9371,25 @@
       "sheet": "декабрь 2026"
     },
     {
+      "uid": "c29a94e192c38aaf@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "title": "Фото Елки (ВЕЧЕР!)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "34",
+      "sheet": "декабрь 2026"
+    },
+    {
       "uid": "2b4d724e24483204@yandex-ag",
       "date": "2026-12-17",
       "person_key": "misha",
@@ -9383,25 +9419,6 @@
       "description": "📋 Детали и ТЗ:\nОбработка и сдача ПБГ",
       "location": "",
       "urls": [],
-      "start_time": null,
-      "end_time": null,
-      "is_all_day": true,
-      "row": "36",
-      "sheet": "декабрь 2026"
-    },
-    {
-      "uid": "4168b4e01d9a1825@yandex-ag",
-      "date": "2026-12-17",
-      "person_key": "tanya",
-      "person_name": "Таня",
-      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-      "title": "Фото Елки (ВЕЧЕР!)",
-      "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-      "location": "",
-      "urls": [
-        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
-      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
@@ -9443,14 +9460,31 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "c7163394a8b429bd@yandex-ag",
+      "uid": "e4190d85f2e9ba6b@yandex-ag",
+      "date": "2026-12-18",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Обработка фото Ёлок",
+      "title": "Обработка фото Ёлок",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nОбработка фото Ёлок",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "31",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "2d8283b13b7d1437@yandex-ag",
       "date": "2026-12-18",
       "person_key": "tanya",
       "person_name": "Таня",
-      "full_text": "Обработка и сдача ФОТО Ёлки + портреты ПБГ",
-      "title": "Обработка и сдача ФОТО Ёлки + портреты ПБГ",
+      "full_text": "портреты ПБГ",
+      "title": "портреты ПБГ",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nОбработка и сдача ФОТО Ёлки + портреты ПБГ",
+      "description": "📋 Детали и ТЗ:\nпортреты ПБГ",
       "location": "",
       "urls": [],
       "start_time": null,
@@ -9545,10 +9579,10 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "b41c5e846f1b30d0@yandex-ag",
+      "uid": "3624691f097bb0e3@yandex-ag",
       "date": "2026-12-21",
-      "person_key": "tanya",
-      "person_name": "Таня",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
       "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
       "title": "Фото Елки (ВЕЧЕР!)",
       "deadline": "",
