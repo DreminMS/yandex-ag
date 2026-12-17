@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:57:27.281950",
+  "updated_at": "2026-12-17T12:33:27.957532",
   "events_by_person": {
     "misha": [
       {
@@ -734,7 +734,7 @@
         "start_time": "10:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "87",
+        "row": "89",
         "sheet": "декабрь 2026"
       },
       {
@@ -751,7 +751,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "84",
+        "row": "86",
         "sheet": "декабрь 2026"
       },
       {
@@ -770,7 +770,7 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -789,7 +789,7 @@
         "start_time": "10:00",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -806,7 +806,7 @@
         "start_time": "14:00",
         "end_time": "16:00",
         "is_all_day": false,
-        "row": "78",
+        "row": "80",
         "sheet": "декабрь 2026"
       },
       {
@@ -823,7 +823,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "79",
+        "row": "81",
         "sheet": "декабрь 2026"
       },
       {
@@ -840,7 +840,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "75",
+        "row": "77",
         "sheet": "декабрь 2026"
       },
       {
@@ -857,7 +857,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "73",
+        "row": "75",
         "sheet": "декабрь 2026"
       },
       {
@@ -876,7 +876,7 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -893,7 +893,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "71",
+        "row": "73",
         "sheet": "декабрь 2026"
       },
       {
@@ -912,7 +912,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -929,7 +929,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -946,7 +946,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "67",
+        "row": "69",
         "sheet": "декабрь 2026"
       },
       {
@@ -965,7 +965,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "63",
+        "row": "65",
         "sheet": "декабрь 2026"
       },
       {
@@ -984,7 +984,7 @@
         "start_time": "11:30",
         "end_time": "14:00",
         "is_all_day": false,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -1001,7 +1001,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "61",
         "sheet": "декабрь 2026"
       },
       {
@@ -1020,7 +1020,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -1037,7 +1037,7 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -1056,7 +1056,7 @@
         "start_time": "18:00",
         "end_time": "20:00",
         "is_all_day": false,
-        "row": "56",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -1075,7 +1075,7 @@
         "start_time": "18:30",
         "end_time": "21:00",
         "is_all_day": false,
-        "row": "53",
+        "row": "55",
         "sheet": "декабрь 2026"
       },
       {
@@ -1092,7 +1092,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "47",
+        "row": "49",
         "sheet": "декабрь 2026"
       },
       {
@@ -1109,7 +1109,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -1128,7 +1128,7 @@
         "start_time": "10:30",
         "end_time": "13:30",
         "is_all_day": false,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -1145,7 +1145,7 @@
         "start_time": "15:00",
         "end_time": "16:00",
         "is_all_day": false,
-        "row": "43",
+        "row": "45",
         "sheet": "декабрь 2026"
       },
       {
@@ -1162,7 +1162,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "44",
+        "row": "46",
         "sheet": "декабрь 2026"
       },
       {
@@ -1181,7 +1181,7 @@
         "start_time": "17:00",
         "end_time": "19:00",
         "is_all_day": false,
-        "row": "39",
+        "row": "41",
         "sheet": "декабрь 2026"
       },
       {
@@ -1200,7 +1200,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "34",
+        "row": "36",
         "sheet": "декабрь 2026"
       },
       {
@@ -1219,7 +1219,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "35",
+        "row": "37",
         "sheet": "декабрь 2026"
       },
       {
@@ -1236,7 +1236,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "36",
+        "row": "38",
         "sheet": "декабрь 2026"
       },
       {
@@ -1253,7 +1253,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "31",
+        "row": "33",
         "sheet": "декабрь 2026"
       },
       {
@@ -1270,7 +1270,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "29",
+        "row": "31",
         "sheet": "декабрь 2026"
       },
       {
@@ -1287,12 +1287,29 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "27",
+        "row": "29",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "3624691f097bb0e3@yandex-ag",
+        "uid": "701ff8667be4b767@yandex-ag",
         "date": "2026-12-21",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "16:40-18:30 Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+        "title": "Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\n16:40-18:30 Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+        "location": "",
+        "urls": [],
+        "start_time": "16:40",
+        "end_time": "18:30",
+        "is_all_day": false,
+        "row": "26",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "d3a11975feb1cb7c@yandex-ag",
+        "date": "2026-12-22",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
         "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
@@ -1306,7 +1323,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "24",
+        "row": "23",
         "sheet": "декабрь 2026"
       },
       {
@@ -1565,7 +1582,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "115",
+        "row": "117",
         "sheet": "декабрь 2026"
       },
       {
@@ -2195,7 +2212,7 @@
         "start_time": "09:50",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "87",
+        "row": "89",
         "sheet": "декабрь 2026"
       },
       {
@@ -2214,7 +2231,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "88",
+        "row": "90",
         "sheet": "декабрь 2026"
       },
       {
@@ -2233,7 +2250,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "84",
+        "row": "86",
         "sheet": "декабрь 2026"
       },
       {
@@ -2250,7 +2267,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "85",
+        "row": "87",
         "sheet": "декабрь 2026"
       },
       {
@@ -2269,7 +2286,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -2286,7 +2303,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -2305,7 +2322,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -2324,7 +2341,7 @@
         "start_time": "13:00",
         "end_time": "14:30",
         "is_all_day": false,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -2343,7 +2360,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "66",
+        "row": "68",
         "sheet": "декабрь 2026"
       },
       {
@@ -2362,7 +2379,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "63",
+        "row": "65",
         "sheet": "декабрь 2026"
       },
       {
@@ -2379,7 +2396,7 @@
         "start_time": "09:00",
         "end_time": "11:00",
         "is_all_day": false,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -2396,7 +2413,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "61",
         "sheet": "декабрь 2026"
       },
       {
@@ -2415,7 +2432,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "60",
+        "row": "62",
         "sheet": "декабрь 2026"
       },
       {
@@ -2434,7 +2451,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "56",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -2451,7 +2468,7 @@
         "start_time": "11:00",
         "end_time": "13:00",
         "is_all_day": false,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -2468,7 +2485,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -2485,7 +2502,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "53",
+        "row": "55",
         "sheet": "декабрь 2026"
       },
       {
@@ -2502,7 +2519,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -2521,7 +2538,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "47",
+        "row": "49",
         "sheet": "декабрь 2026"
       },
       {
@@ -2538,7 +2555,7 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -2557,7 +2574,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "43",
+        "row": "45",
         "sheet": "декабрь 2026"
       },
       {
@@ -2574,7 +2591,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "44",
+        "row": "46",
         "sheet": "декабрь 2026"
       },
       {
@@ -2591,7 +2608,7 @@
         "start_time": "11:00",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "38",
+        "row": "40",
         "sheet": "декабрь 2026"
       },
       {
@@ -2610,7 +2627,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "40",
+        "row": "42",
         "sheet": "декабрь 2026"
       },
       {
@@ -2629,7 +2646,24 @@
         "start_time": "16:00",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "39",
+        "row": "41",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "7f673dd51b4128a0@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
+        "title": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nФотоПроект Баланс белого, ВДНХ, дофоткать",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "38",
         "sheet": "декабрь 2026"
       },
       {
@@ -2646,7 +2680,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "35",
+        "row": "37",
         "sheet": "декабрь 2026"
       },
       {
@@ -2663,7 +2697,26 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "31",
+        "row": "33",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "a46280c74d940e1a@yandex-ag",
+        "date": "2026-12-21",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+        "title": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "25",
         "sheet": "декабрь 2026"
       },
       {
@@ -3482,7 +3535,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "87",
+        "row": "89",
         "sheet": "декабрь 2026"
       },
       {
@@ -3499,7 +3552,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "84",
+        "row": "86",
         "sheet": "декабрь 2026"
       },
       {
@@ -3516,7 +3569,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -3533,7 +3586,7 @@
         "start_time": "10:00",
         "end_time": "12:00",
         "is_all_day": false,
-        "row": "81",
+        "row": "83",
         "sheet": "декабрь 2026"
       },
       {
@@ -3550,7 +3603,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -3567,7 +3620,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "75",
+        "row": "77",
         "sheet": "декабрь 2026"
       },
       {
@@ -3584,7 +3637,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "73",
+        "row": "75",
         "sheet": "декабрь 2026"
       },
       {
@@ -3601,7 +3654,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -3618,7 +3671,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -3635,7 +3688,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -3652,7 +3705,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "61",
         "sheet": "декабрь 2026"
       },
       {
@@ -3671,7 +3724,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -3688,7 +3741,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "56",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -3707,7 +3760,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "57",
+        "row": "59",
         "sheet": "декабрь 2026"
       },
       {
@@ -3724,7 +3777,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "47",
+        "row": "49",
         "sheet": "декабрь 2026"
       },
       {
@@ -3743,7 +3796,7 @@
         "start_time": "13:00",
         "end_time": "15:00",
         "is_all_day": false,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -3760,7 +3813,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -3779,7 +3832,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "43",
+        "row": "45",
         "sheet": "декабрь 2026"
       },
       {
@@ -3796,7 +3849,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "39",
+        "row": "41",
         "sheet": "декабрь 2026"
       },
       {
@@ -3813,7 +3866,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "29",
+        "row": "31",
         "sheet": "декабрь 2026"
       },
       {
@@ -3830,7 +3883,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "27",
+        "row": "29",
         "sheet": "декабрь 2026"
       },
       {
@@ -3849,7 +3902,7 @@
         "start_time": "14:00",
         "end_time": "16:00",
         "is_all_day": false,
-        "row": "24",
+        "row": "25",
         "sheet": "декабрь 2026"
       },
       {
@@ -4632,7 +4685,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "87",
+        "row": "89",
         "sheet": "декабрь 2026"
       },
       {
@@ -4651,7 +4704,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "84",
+        "row": "86",
         "sheet": "декабрь 2026"
       },
       {
@@ -4668,7 +4721,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "85",
+        "row": "87",
         "sheet": "декабрь 2026"
       },
       {
@@ -4687,7 +4740,7 @@
         "start_time": "09:00",
         "end_time": "11:00",
         "is_all_day": false,
-        "row": "81",
+        "row": "83",
         "sheet": "декабрь 2026"
       },
       {
@@ -4706,7 +4759,7 @@
         "start_time": "15:30",
         "end_time": "18:00",
         "is_all_day": false,
-        "row": "82",
+        "row": "84",
         "sheet": "декабрь 2026"
       },
       {
@@ -4723,7 +4776,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "77",
+        "row": "79",
         "sheet": "декабрь 2026"
       },
       {
@@ -4740,7 +4793,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "78",
+        "row": "80",
         "sheet": "декабрь 2026"
       },
       {
@@ -4759,7 +4812,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "70",
+        "row": "72",
         "sheet": "декабрь 2026"
       },
       {
@@ -4776,7 +4829,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "65",
+        "row": "67",
         "sheet": "декабрь 2026"
       },
       {
@@ -4793,7 +4846,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "62",
+        "row": "64",
         "sheet": "декабрь 2026"
       },
       {
@@ -4812,7 +4865,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "59",
+        "row": "61",
         "sheet": "декабрь 2026"
       },
       {
@@ -4829,7 +4882,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "55",
+        "row": "57",
         "sheet": "декабрь 2026"
       },
       {
@@ -4846,7 +4899,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "56",
+        "row": "58",
         "sheet": "декабрь 2026"
       },
       {
@@ -4863,7 +4916,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "53",
+        "row": "55",
         "sheet": "декабрь 2026"
       },
       {
@@ -4880,7 +4933,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "51",
+        "row": "53",
         "sheet": "декабрь 2026"
       },
       {
@@ -4897,7 +4950,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "47",
+        "row": "49",
         "sheet": "декабрь 2026"
       },
       {
@@ -4916,7 +4969,7 @@
         "start_time": "00:00",
         "end_time": "00:05",
         "is_all_day": false,
-        "row": "48",
+        "row": "50",
         "sheet": "декабрь 2026"
       },
       {
@@ -4933,7 +4986,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "44",
+        "row": "46",
         "sheet": "декабрь 2026"
       },
       {
@@ -4952,7 +5005,7 @@
         "start_time": "10:30",
         "end_time": "13:30",
         "is_all_day": false,
-        "row": "42",
+        "row": "44",
         "sheet": "декабрь 2026"
       },
       {
@@ -4969,7 +5022,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "39",
+        "row": "41",
         "sheet": "декабрь 2026"
       },
       {
@@ -4986,7 +5039,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "34",
+        "row": "36",
         "sheet": "декабрь 2026"
       },
       {
@@ -5003,7 +5056,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "31",
+        "row": "33",
         "sheet": "декабрь 2026"
       },
       {
@@ -5020,7 +5073,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "24",
+        "row": "25",
         "sheet": "декабрь 2026"
       },
       {
@@ -5416,7 +5469,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "115",
+      "row": "117",
       "sheet": "декабрь 2026"
     },
     {
@@ -7780,7 +7833,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "87",
+      "row": "89",
       "sheet": "декабрь 2026"
     },
     {
@@ -7797,7 +7850,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "87",
+      "row": "89",
       "sheet": "декабрь 2026"
     },
     {
@@ -7816,7 +7869,7 @@
       "start_time": "09:50",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "87",
+      "row": "89",
       "sheet": "декабрь 2026"
     },
     {
@@ -7835,7 +7888,7 @@
       "start_time": "10:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "87",
+      "row": "89",
       "sheet": "декабрь 2026"
     },
     {
@@ -7854,7 +7907,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "88",
+      "row": "90",
       "sheet": "декабрь 2026"
     },
     {
@@ -7871,7 +7924,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "84",
+      "row": "86",
       "sheet": "декабрь 2026"
     },
     {
@@ -7890,7 +7943,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "84",
+      "row": "86",
       "sheet": "декабрь 2026"
     },
     {
@@ -7907,7 +7960,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "85",
+      "row": "87",
       "sheet": "декабрь 2026"
     },
     {
@@ -7924,7 +7977,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "84",
+      "row": "86",
       "sheet": "декабрь 2026"
     },
     {
@@ -7943,7 +7996,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "84",
+      "row": "86",
       "sheet": "декабрь 2026"
     },
     {
@@ -7960,7 +8013,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "85",
+      "row": "87",
       "sheet": "декабрь 2026"
     },
     {
@@ -7979,7 +8032,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -7996,7 +8049,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -8015,7 +8068,7 @@
       "start_time": "09:00",
       "end_time": "11:00",
       "is_all_day": false,
-      "row": "81",
+      "row": "83",
       "sheet": "декабрь 2026"
     },
     {
@@ -8032,7 +8085,7 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "81",
+      "row": "83",
       "sheet": "декабрь 2026"
     },
     {
@@ -8051,7 +8104,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -8070,7 +8123,7 @@
       "start_time": "15:30",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "82",
+      "row": "84",
       "sheet": "декабрь 2026"
     },
     {
@@ -8087,7 +8140,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -8104,7 +8157,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -8121,7 +8174,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -8138,7 +8191,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "78",
+      "row": "80",
       "sheet": "декабрь 2026"
     },
     {
@@ -8157,7 +8210,7 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "77",
+      "row": "79",
       "sheet": "декабрь 2026"
     },
     {
@@ -8174,7 +8227,7 @@
       "start_time": "14:00",
       "end_time": "16:00",
       "is_all_day": false,
-      "row": "78",
+      "row": "80",
       "sheet": "декабрь 2026"
     },
     {
@@ -8191,7 +8244,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "79",
+      "row": "81",
       "sheet": "декабрь 2026"
     },
     {
@@ -8208,7 +8261,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "75",
+      "row": "77",
       "sheet": "декабрь 2026"
     },
     {
@@ -8225,7 +8278,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "75",
+      "row": "77",
       "sheet": "декабрь 2026"
     },
     {
@@ -8242,7 +8295,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "73",
+      "row": "75",
       "sheet": "декабрь 2026"
     },
     {
@@ -8259,7 +8312,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "73",
+      "row": "75",
       "sheet": "декабрь 2026"
     },
     {
@@ -8278,7 +8331,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -8295,7 +8348,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -8314,7 +8367,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -8333,7 +8386,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "70",
+      "row": "72",
       "sheet": "декабрь 2026"
     },
     {
@@ -8350,7 +8403,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "71",
+      "row": "73",
       "sheet": "декабрь 2026"
     },
     {
@@ -8369,7 +8422,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8386,7 +8439,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -8403,7 +8456,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "67",
+      "row": "69",
       "sheet": "декабрь 2026"
     },
     {
@@ -8420,7 +8473,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8437,7 +8490,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8456,7 +8509,7 @@
       "start_time": "13:00",
       "end_time": "14:30",
       "is_all_day": false,
-      "row": "65",
+      "row": "67",
       "sheet": "декабрь 2026"
     },
     {
@@ -8475,7 +8528,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "66",
+      "row": "68",
       "sheet": "декабрь 2026"
     },
     {
@@ -8494,7 +8547,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "63",
+      "row": "65",
       "sheet": "декабрь 2026"
     },
     {
@@ -8513,7 +8566,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "63",
+      "row": "65",
       "sheet": "декабрь 2026"
     },
     {
@@ -8530,7 +8583,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -8547,7 +8600,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -8564,7 +8617,7 @@
       "start_time": "09:00",
       "end_time": "11:00",
       "is_all_day": false,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -8583,7 +8636,7 @@
       "start_time": "11:30",
       "end_time": "14:00",
       "is_all_day": false,
-      "row": "62",
+      "row": "64",
       "sheet": "декабрь 2026"
     },
     {
@@ -8600,7 +8653,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "61",
       "sheet": "декабрь 2026"
     },
     {
@@ -8619,7 +8672,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8636,7 +8689,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "61",
       "sheet": "декабрь 2026"
     },
     {
@@ -8655,7 +8708,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "60",
+      "row": "62",
       "sheet": "декабрь 2026"
     },
     {
@@ -8672,7 +8725,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "61",
       "sheet": "декабрь 2026"
     },
     {
@@ -8691,7 +8744,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "59",
+      "row": "61",
       "sheet": "декабрь 2026"
     },
     {
@@ -8710,7 +8763,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "56",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -8729,7 +8782,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8746,7 +8799,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "56",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -8765,7 +8818,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8782,7 +8835,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8799,7 +8852,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "56",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -8816,7 +8869,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8833,7 +8886,7 @@
       "start_time": "11:00",
       "end_time": "13:00",
       "is_all_day": false,
-      "row": "55",
+      "row": "57",
       "sheet": "декабрь 2026"
     },
     {
@@ -8850,7 +8903,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "57",
+      "row": "59",
       "sheet": "декабрь 2026"
     },
     {
@@ -8869,7 +8922,7 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "is_all_day": false,
-      "row": "56",
+      "row": "58",
       "sheet": "декабрь 2026"
     },
     {
@@ -8886,7 +8939,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "53",
+      "row": "55",
       "sheet": "декабрь 2026"
     },
     {
@@ -8903,7 +8956,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "53",
+      "row": "55",
       "sheet": "декабрь 2026"
     },
     {
@@ -8922,7 +8975,7 @@
       "start_time": "18:30",
       "end_time": "21:00",
       "is_all_day": false,
-      "row": "53",
+      "row": "55",
       "sheet": "декабрь 2026"
     },
     {
@@ -8939,7 +8992,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8956,7 +9009,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "51",
+      "row": "53",
       "sheet": "декабрь 2026"
     },
     {
@@ -8973,7 +9026,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "47",
+      "row": "49",
       "sheet": "декабрь 2026"
     },
     {
@@ -8990,7 +9043,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "47",
+      "row": "49",
       "sheet": "декабрь 2026"
     },
     {
@@ -9009,7 +9062,7 @@
       "start_time": "00:00",
       "end_time": "00:05",
       "is_all_day": false,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -9026,7 +9079,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "47",
+      "row": "49",
       "sheet": "декабрь 2026"
     },
     {
@@ -9045,7 +9098,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "47",
+      "row": "49",
       "sheet": "декабрь 2026"
     },
     {
@@ -9064,7 +9117,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -9081,7 +9134,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -9098,7 +9151,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "48",
+      "row": "50",
       "sheet": "декабрь 2026"
     },
     {
@@ -9117,7 +9170,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "43",
+      "row": "45",
       "sheet": "декабрь 2026"
     },
     {
@@ -9134,7 +9187,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "44",
+      "row": "46",
       "sheet": "декабрь 2026"
     },
     {
@@ -9151,7 +9204,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "42",
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -9170,7 +9223,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "43",
+      "row": "45",
       "sheet": "декабрь 2026"
     },
     {
@@ -9187,7 +9240,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "44",
+      "row": "46",
       "sheet": "декабрь 2026"
     },
     {
@@ -9206,7 +9259,7 @@
       "start_time": "10:30",
       "end_time": "13:30",
       "is_all_day": false,
-      "row": "42",
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -9225,7 +9278,7 @@
       "start_time": "10:30",
       "end_time": "13:30",
       "is_all_day": false,
-      "row": "42",
+      "row": "44",
       "sheet": "декабрь 2026"
     },
     {
@@ -9242,7 +9295,7 @@
       "start_time": "15:00",
       "end_time": "16:00",
       "is_all_day": false,
-      "row": "43",
+      "row": "45",
       "sheet": "декабрь 2026"
     },
     {
@@ -9259,7 +9312,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "44",
+      "row": "46",
       "sheet": "декабрь 2026"
     },
     {
@@ -9276,7 +9329,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -9293,7 +9346,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -9310,7 +9363,7 @@
       "start_time": "11:00",
       "end_time": "12:00",
       "is_all_day": false,
-      "row": "38",
+      "row": "40",
       "sheet": "декабрь 2026"
     },
     {
@@ -9329,7 +9382,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "40",
+      "row": "42",
       "sheet": "декабрь 2026"
     },
     {
@@ -9348,7 +9401,7 @@
       "start_time": "16:00",
       "end_time": "18:00",
       "is_all_day": false,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -9367,7 +9420,7 @@
       "start_time": "17:00",
       "end_time": "19:00",
       "is_all_day": false,
-      "row": "39",
+      "row": "41",
       "sheet": "декабрь 2026"
     },
     {
@@ -9386,7 +9439,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "34",
+      "row": "36",
       "sheet": "декабрь 2026"
     },
     {
@@ -9405,7 +9458,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "35",
+      "row": "37",
       "sheet": "декабрь 2026"
     },
     {
@@ -9422,7 +9475,24 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "36",
+      "row": "38",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "7f673dd51b4128a0@yandex-ag",
+      "date": "2026-12-17",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
+      "title": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nФотоПроект Баланс белого, ВДНХ, дофоткать",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "38",
       "sheet": "декабрь 2026"
     },
     {
@@ -9439,7 +9509,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "34",
+      "row": "36",
       "sheet": "декабрь 2026"
     },
     {
@@ -9456,7 +9526,7 @@
       "start_time": "13:00",
       "end_time": "15:00",
       "is_all_day": false,
-      "row": "35",
+      "row": "37",
       "sheet": "декабрь 2026"
     },
     {
@@ -9473,7 +9543,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "31",
+      "row": "33",
       "sheet": "декабрь 2026"
     },
     {
@@ -9490,7 +9560,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "31",
+      "row": "33",
       "sheet": "декабрь 2026"
     },
     {
@@ -9507,7 +9577,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "31",
+      "row": "33",
       "sheet": "декабрь 2026"
     },
     {
@@ -9524,7 +9594,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "29",
+      "row": "31",
       "sheet": "декабрь 2026"
     },
     {
@@ -9541,7 +9611,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "29",
+      "row": "31",
       "sheet": "декабрь 2026"
     },
     {
@@ -9558,7 +9628,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "27",
+      "row": "29",
       "sheet": "декабрь 2026"
     },
     {
@@ -9575,26 +9645,26 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "27",
+      "row": "29",
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "3624691f097bb0e3@yandex-ag",
+      "uid": "a46280c74d940e1a@yandex-ag",
       "date": "2026-12-21",
-      "person_key": "misha",
-      "person_name": "Михаил Дремин",
-      "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-      "title": "Фото Елки (ВЕЧЕР!)",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+      "title": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого",
       "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
       "location": "",
       "urls": [
-        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
       ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "24",
+      "row": "25",
       "sheet": "декабрь 2026"
     },
     {
@@ -9611,7 +9681,7 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "24",
+      "row": "25",
       "sheet": "декабрь 2026"
     },
     {
@@ -9630,7 +9700,43 @@
       "start_time": "14:00",
       "end_time": "16:00",
       "is_all_day": false,
-      "row": "24",
+      "row": "25",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "701ff8667be4b767@yandex-ag",
+      "date": "2026-12-21",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "16:40-18:30 Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+      "title": "Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\n16:40-18:30 Торжественная церемония награждения лауреатов IV Национальной премии «Умный город»",
+      "location": "",
+      "urls": [],
+      "start_time": "16:40",
+      "end_time": "18:30",
+      "is_all_day": false,
+      "row": "26",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "d3a11975feb1cb7c@yandex-ag",
+      "date": "2026-12-22",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "title": "Фото Елки (ВЕЧЕР!)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "23",
       "sheet": "декабрь 2026"
     },
     {
