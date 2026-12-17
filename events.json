@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:33:27.957532",
+  "updated_at": "2026-12-17T18:51:21.322434",
   "events_by_person": {
     "misha": [
       {
@@ -1185,25 +1185,6 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "c29a94e192c38aaf@yandex-ag",
-        "date": "2026-12-17",
-        "person_key": "misha",
-        "person_name": "Михаил Дремин",
-        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "title": "Фото Елки (ВЕЧЕР!)",
-        "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-        "location": "",
-        "urls": [
-          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
-        ],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
-        "row": "36",
-        "sheet": "декабрь 2026"
-      },
-      {
         "uid": "2b4d724e24483204@yandex-ag",
         "date": "2026-12-17",
         "person_key": "misha",
@@ -1223,16 +1204,18 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "532e5fa67a7bbd50@yandex-ag",
+        "uid": "c29a94e192c38aaf@yandex-ag",
         "date": "2026-12-17",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "Обработка и сдача ПБГ",
-        "title": "Обработка и сдача ПБГ",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n\n1. Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n2. Суворовская площадь, 2 (театр Российской армии) \n3. Сухаревская площадь",
+        "title": "Фото Елки (ВЕЧЕР!)",
         "deadline": "",
-        "description": "📋 Детали и ТЗ:\nОбработка и сдача ПБГ",
-        "location": "",
-        "urls": [],
+        "description": "📍 Адрес: Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0-%20%D0%BC.%20%C2%AB%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%B0%D1%8F%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0-%20%D0%BC.%20%C2%AB%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%B0%D1%8F%29\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n\n1. Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n2. Суворовская площадь, 2 (театр Российской армии) \n3. Сухаревская площадь",
+        "location": "Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)",
+        "urls": [
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+        ],
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
@@ -1308,14 +1291,14 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "d3a11975feb1cb7c@yandex-ag",
+        "uid": "6efc679c1eabc5d3@yandex-ag",
         "date": "2026-12-22",
         "person_key": "misha",
         "person_name": "Михаил Дремин",
-        "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\nСеверный речной вокзал- с «Сухаревской» по Кольцевой до «Белорусской», пересадка на зелёную до «Водного стадиона»Искусственная ель \"Яркая\" 15м - САО, Северный речной вокзал",
         "title": "Фото Елки (ВЕЧЕР!)",
         "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\nСеверный речной вокзал- с «Сухаревской» по Кольцевой до «Белорусской», пересадка на зелёную до «Водного стадиона»Искусственная ель \"Яркая\" 15м - САО, Северный речной вокзал",
         "location": "",
         "urls": [
           "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
@@ -1343,6 +1326,40 @@
         "end_time": "15:00",
         "is_all_day": false,
         "row": "22",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "8678832527afdcde@yandex-ag",
+        "date": "2026-12-23",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "До 14.00 ОБРАБОТКА  ФОТО Книжки для слепых детей",
+        "title": "ОБРАБОТКА  ФОТО Книжки для слепых детей",
+        "deadline": "до 14:00",
+        "description": "⏳ Срок сдачи: до 14:00\n\n📋 Детали и ТЗ:\nДо 14.00 ОБРАБОТКА  ФОТО Книжки для слепых детей",
+        "location": "",
+        "urls": [],
+        "start_time": "12:00",
+        "end_time": "14:00",
+        "is_all_day": false,
+        "row": "18",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "ac944830590b4d4c@yandex-ag",
+        "date": "2026-12-23",
+        "person_key": "misha",
+        "person_name": "Михаил Дремин",
+        "full_text": "До 15.00 ОБработка ФОТО Елка (СРВ)",
+        "title": "ОБработка ФОТО Елка (СРВ)",
+        "deadline": "до 15:00",
+        "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nДо 15.00 ОБработка ФОТО Елка (СРВ)",
+        "location": "",
+        "urls": [],
+        "start_time": "13:00",
+        "end_time": "15:00",
+        "is_all_day": false,
+        "row": "19",
         "sheet": "декабрь 2026"
       },
       {
@@ -2650,23 +2667,6 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "7f673dd51b4128a0@yandex-ag",
-        "date": "2026-12-17",
-        "person_key": "tanya",
-        "person_name": "Таня",
-        "full_text": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
-        "title": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
-        "deadline": "",
-        "description": "📋 Детали и ТЗ:\nФотоПроект Баланс белого, ВДНХ, дофоткать",
-        "location": "",
-        "urls": [],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
-        "row": "38",
-        "sheet": "декабрь 2026"
-      },
-      {
         "uid": "3d19610e5a01abd5@yandex-ag",
         "date": "2026-12-17",
         "person_key": "tanya",
@@ -2684,39 +2684,75 @@
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "2d8283b13b7d1437@yandex-ag",
+        "uid": "2e76ded07d11ef70@yandex-ag",
         "date": "2026-12-18",
         "person_key": "tanya",
         "person_name": "Таня",
-        "full_text": "портреты ПБГ",
-        "title": "портреты ПБГ",
-        "deadline": "",
-        "description": "📋 Детали и ТЗ:\nпортреты ПБГ",
+        "full_text": "до 12.00 ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
+        "title": "ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
+        "deadline": "до 12:00",
+        "description": "⏳ Срок сдачи: до 12:00\n\n📋 Детали и ТЗ:\nдо 12.00 ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
         "location": "",
         "urls": [],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "is_all_day": false,
         "row": "33",
         "sheet": "декабрь 2026"
       },
       {
-        "uid": "a46280c74d940e1a@yandex-ag",
+        "uid": "b41c5e846f1b30d0@yandex-ag",
         "date": "2026-12-21",
         "person_key": "tanya",
         "person_name": "Таня",
-        "full_text": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
-        "title": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого",
+        "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n1. Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО, \n 2. Таганская площадь — от «Добрынинской» две станции по Кольцевой («Павелецкая», «Таганская»)",
+        "title": "Фото Елки (ВЕЧЕР!)",
         "deadline": "",
-        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
-        "location": "",
+        "description": "📍 Адрес: Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0%E2%80%94%20%D0%BC.%20%C2%AB%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D1%81%D0%B5%D1%80%D0%B0%D1%8F%29.%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B5%D0%BB%D1%8C%20%22%D0%AF%D1%80%D0%BA%D0%B0%D1%8F%22%2015%D0%BC%20-%20%D0%A6%D0%90%D0%9E\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0%E2%80%94%20%D0%BC.%20%C2%AB%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D1%81%D0%B5%D1%80%D0%B0%D1%8F%29.%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B5%D0%BB%D1%8C%20%22%D0%AF%D1%80%D0%BA%D0%B0%D1%8F%22%2015%D0%BC%20-%20%D0%A6%D0%90%D0%9E\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n1. Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО, \n 2. Таганская площадь — от «Добрынинской» две станции по Кольцевой («Павелецкая», «Таганская»)",
+        "location": "Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО",
         "urls": [
-          "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
+          "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
         ],
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
+        "row": "26",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "a9c0332ae8b4280c@yandex-ag",
+        "date": "2026-12-21",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "ДО 11:00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+        "title": "Обработка и сдача фотопроекта Баланс Белого",
+        "deadline": "до 11:00",
+        "description": "⏳ Срок сдачи: до 11:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11:00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
+        ],
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "is_all_day": false,
         "row": "25",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "a8d0afe3e0ea5f0c@yandex-ag",
+        "date": "2026-12-22",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "до 13.00 Обработка Елок",
+        "title": "Обработка Елок",
+        "deadline": "до 13:00",
+        "description": "⏳ Срок сдачи: до 13:00\n\n📋 Детали и ТЗ:\nдо 13.00 Обработка Елок",
+        "location": "",
+        "urls": [],
+        "start_time": "11:00",
+        "end_time": "13:00",
+        "is_all_day": false,
+        "row": "22",
         "sheet": "декабрь 2026"
       },
       {
@@ -2733,24 +2769,7 @@
         "start_time": "16:00",
         "end_time": "19:00",
         "is_all_day": false,
-        "row": "22",
-        "sheet": "декабрь 2026"
-      },
-      {
-        "uid": "026387ec3a8e432a@yandex-ag",
-        "date": "2026-12-23",
-        "person_key": "tanya",
-        "person_name": "Таня",
-        "full_text": "Фотопроект. Украшения театров",
-        "title": "Фотопроект. Украшения театров",
-        "deadline": "",
-        "description": "📋 Детали и ТЗ:\nФотопроект. Украшения театров",
-        "location": "",
-        "urls": [],
-        "start_time": null,
-        "end_time": null,
-        "is_all_day": true,
-        "row": "18",
+        "row": "23",
         "sheet": "декабрь 2026"
       },
       {
@@ -2785,6 +2804,25 @@
         "end_time": null,
         "is_all_day": true,
         "row": "20",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "865d93b95d9bc152@yandex-ag",
+        "date": "2026-12-23",
+        "person_key": "tanya",
+        "person_name": "Таня",
+        "full_text": "(под вопросом) 11:30-15:30 Фотопроект. Украшения театров Локация: Театр Гоголя, Театр Модерн https://disk.yandex.ru/i/vLYmMPZ7VOR9dw",
+        "title": "(под вопросом)  Фотопроект. Украшения театров",
+        "deadline": "",
+        "description": "📍 Адрес: Театр Гоголя, Театр Модерн\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F%2C%20%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F%2C%20%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/vLYmMPZ7VOR9dw\n\n📋 Детали и ТЗ:\n(под вопросом) 11:30-15:30 Фотопроект. Украшения театров Локация: Театр Гоголя, Театр Модерн https://disk.yandex.ru/i/vLYmMPZ7VOR9dw",
+        "location": "Театр Гоголя, Театр Модерн",
+        "urls": [
+          "https://disk.yandex.ru/i/vLYmMPZ7VOR9dw"
+        ],
+        "start_time": "11:30",
+        "end_time": "15:30",
+        "is_all_day": false,
+        "row": "18",
         "sheet": "декабрь 2026"
       },
       {
@@ -3850,6 +3888,44 @@
         "end_time": null,
         "is_all_day": true,
         "row": "41",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "21cf576478955b20@yandex-ag",
+        "date": "2026-12-17",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Монтаж спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+        "title": "Монтаж спасатели",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/D8tUcl2LwdaG5A\n\n📋 Детали и ТЗ:\nМонтаж спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/D8tUcl2LwdaG5A"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "36",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "80c8b8339d5dd25b@yandex-ag",
+        "date": "2026-12-18",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Монтаж и сдача спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+        "title": "Монтаж и сдача спасатели",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/D8tUcl2LwdaG5A\n\n📋 Детали и ТЗ:\nМонтаж и сдача спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/D8tUcl2LwdaG5A"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "33",
         "sheet": "декабрь 2026"
       },
       {
@@ -5109,7 +5185,7 @@
         "start_time": null,
         "end_time": null,
         "is_all_day": true,
-        "row": "20",
+        "row": "18",
         "sheet": "декабрь 2026"
       },
       {
@@ -9424,25 +9500,6 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "c29a94e192c38aaf@yandex-ag",
-      "date": "2026-12-17",
-      "person_key": "misha",
-      "person_name": "Михаил Дремин",
-      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-      "title": "Фото Елки (ВЕЧЕР!)",
-      "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
-      "location": "",
-      "urls": [
-        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
-      ],
-      "start_time": null,
-      "end_time": null,
-      "is_all_day": true,
-      "row": "36",
-      "sheet": "декабрь 2026"
-    },
-    {
       "uid": "2b4d724e24483204@yandex-ag",
       "date": "2026-12-17",
       "person_key": "misha",
@@ -9462,16 +9519,18 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "532e5fa67a7bbd50@yandex-ag",
+      "uid": "c29a94e192c38aaf@yandex-ag",
       "date": "2026-12-17",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "Обработка и сдача ПБГ",
-      "title": "Обработка и сдача ПБГ",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n\n1. Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n2. Суворовская площадь, 2 (театр Российской армии) \n3. Сухаревская площадь",
+      "title": "Фото Елки (ВЕЧЕР!)",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nОбработка и сдача ПБГ",
-      "location": "",
-      "urls": [],
+      "description": "📍 Адрес: Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0-%20%D0%BC.%20%C2%AB%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%B0%D1%8F%29\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0-%20%D0%BC.%20%C2%AB%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%B0%D1%8F%29\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n\n1. Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)\n2. Суворовская площадь, 2 (театр Российской армии) \n3. Сухаревская площадь",
+      "location": "Рижская площадь - м. «Рижская» (Кольцевая / оранжевая)",
+      "urls": [
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
+      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
@@ -9479,20 +9538,22 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "7f673dd51b4128a0@yandex-ag",
+      "uid": "21cf576478955b20@yandex-ag",
       "date": "2026-12-17",
-      "person_key": "tanya",
-      "person_name": "Таня",
-      "full_text": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
-      "title": "ФотоПроект Баланс белого, ВДНХ, дофоткать",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Монтаж спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+      "title": "Монтаж спасатели",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nФотоПроект Баланс белого, ВДНХ, дофоткать",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/D8tUcl2LwdaG5A\n\n📋 Детали и ТЗ:\nМонтаж спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
       "location": "",
-      "urls": [],
+      "urls": [
+        "https://disk.yandex.ru/i/D8tUcl2LwdaG5A"
+      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "38",
+      "row": "36",
       "sheet": "декабрь 2026"
     },
     {
@@ -9547,16 +9608,18 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "2d8283b13b7d1437@yandex-ag",
+      "uid": "80c8b8339d5dd25b@yandex-ag",
       "date": "2026-12-18",
-      "person_key": "tanya",
-      "person_name": "Таня",
-      "full_text": "портреты ПБГ",
-      "title": "портреты ПБГ",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Монтаж и сдача спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
+      "title": "Монтаж и сдача спасатели",
       "deadline": "",
-      "description": "📋 Детали и ТЗ:\nпортреты ПБГ",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/D8tUcl2LwdaG5A\n\n📋 Детали и ТЗ:\nМонтаж и сдача спасатели https://disk.yandex.ru/i/D8tUcl2LwdaG5A",
       "location": "",
-      "urls": [],
+      "urls": [
+        "https://disk.yandex.ru/i/D8tUcl2LwdaG5A"
+      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
@@ -9577,6 +9640,23 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "33",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "2e76ded07d11ef70@yandex-ag",
+      "date": "2026-12-18",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "до 12.00 ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
+      "title": "ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
+      "deadline": "до 12:00",
+      "description": "⏳ Срок сдачи: до 12:00\n\n📋 Детали и ТЗ:\nдо 12.00 ОБРАБОТКА ДЕФЕКТОСКОПИСТ",
+      "location": "",
+      "urls": [],
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "is_all_day": false,
       "row": "33",
       "sheet": "декабрь 2026"
     },
@@ -9649,22 +9729,22 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "a46280c74d940e1a@yandex-ag",
+      "uid": "b41c5e846f1b30d0@yandex-ag",
       "date": "2026-12-21",
       "person_key": "tanya",
       "person_name": "Таня",
-      "full_text": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
-      "title": "ДО 11^00  Обработка и сдача фотопроекта Баланс Белого",
+      "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n1. Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО, \n 2. Таганская площадь — от «Добрынинской» две станции по Кольцевой («Павелецкая», «Таганская»)",
+      "title": "Фото Елки (ВЕЧЕР!)",
       "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11^00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
-      "location": "",
+      "description": "📍 Адрес: Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0%E2%80%94%20%D0%BC.%20%C2%AB%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D1%81%D0%B5%D1%80%D0%B0%D1%8F%29.%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B5%D0%BB%D1%8C%20%22%D0%AF%D1%80%D0%BA%D0%B0%D1%8F%22%2015%D0%BC%20-%20%D0%A6%D0%90%D0%9E\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%C2%A0%E2%80%94%20%D0%BC.%20%C2%AB%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%C2%BB%20%28%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F%20/%20%D1%81%D0%B5%D1%80%D0%B0%D1%8F%29.%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B5%D0%BB%D1%8C%20%22%D0%AF%D1%80%D0%BA%D0%B0%D1%8F%22%2015%D0%BC%20-%20%D0%A6%D0%90%D0%9E\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n1. Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО, \n 2. Таганская площадь — от «Добрынинской» две станции по Кольцевой («Павелецкая», «Таганская»)",
+      "location": "Серпуховская площадь — м. «Добрынинская» (Кольцевая / серая).Искусственная ель \"Яркая\" 15м - ЦАО",
       "urls": [
-        "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
+        "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
       ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "25",
+      "row": "26",
       "sheet": "декабрь 2026"
     },
     {
@@ -9681,6 +9761,25 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
+      "row": "25",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "a9c0332ae8b4280c@yandex-ag",
+      "date": "2026-12-21",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "ДО 11:00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+      "title": "Обработка и сдача фотопроекта Баланс Белого",
+      "deadline": "до 11:00",
+      "description": "⏳ Срок сдачи: до 11:00\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/-_gXW3jsXOXeEA\n\n📋 Детали и ТЗ:\nДО 11:00  Обработка и сдача фотопроекта Баланс Белого https://disk.yandex.ru/i/-_gXW3jsXOXeEA",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/-_gXW3jsXOXeEA"
+      ],
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "is_all_day": false,
       "row": "25",
       "sheet": "декабрь 2026"
     },
@@ -9721,14 +9820,14 @@
       "sheet": "декабрь 2026"
     },
     {
-      "uid": "d3a11975feb1cb7c@yandex-ag",
+      "uid": "6efc679c1eabc5d3@yandex-ag",
       "date": "2026-12-22",
       "person_key": "misha",
       "person_name": "Михаил Дремин",
-      "full_text": "Фото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "full_text": "Фото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\nСеверный речной вокзал- с «Сухаревской» по Кольцевой до «Белорусской», пересадка на зелёную до «Водного стадиона»Искусственная ель \"Яркая\" 15м - САО, Северный речной вокзал",
       "title": "Фото Елки (ВЕЧЕР!)",
       "deadline": "",
-      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!) https://disk.yandex.ru/i/3pECYV1Dqk2aLg",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\n📋 Детали и ТЗ:\nФото Елки (ВЕЧЕР!)https://disk.yandex.ru/i/3pECYV1Dqk2aLg\n\nСеверный речной вокзал- с «Сухаревской» по Кольцевой до «Белорусской», пересадка на зелёную до «Водного стадиона»Искусственная ель \"Яркая\" 15м - САО, Северный речной вокзал",
       "location": "",
       "urls": [
         "https://disk.yandex.ru/i/3pECYV1Dqk2aLg"
@@ -9737,6 +9836,23 @@
       "end_time": null,
       "is_all_day": true,
       "row": "23",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "a8d0afe3e0ea5f0c@yandex-ag",
+      "date": "2026-12-22",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "до 13.00 Обработка Елок",
+      "title": "Обработка Елок",
+      "deadline": "до 13:00",
+      "description": "⏳ Срок сдачи: до 13:00\n\n📋 Детали и ТЗ:\nдо 13.00 Обработка Елок",
+      "location": "",
+      "urls": [],
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "is_all_day": false,
+      "row": "22",
       "sheet": "декабрь 2026"
     },
     {
@@ -9791,7 +9907,7 @@
       "start_time": "16:00",
       "end_time": "19:00",
       "is_all_day": false,
-      "row": "22",
+      "row": "23",
       "sheet": "декабрь 2026"
     },
     {
@@ -9809,23 +9925,6 @@
       "end_time": "19:00",
       "is_all_day": false,
       "row": "22",
-      "sheet": "декабрь 2026"
-    },
-    {
-      "uid": "026387ec3a8e432a@yandex-ag",
-      "date": "2026-12-23",
-      "person_key": "tanya",
-      "person_name": "Таня",
-      "full_text": "Фотопроект. Украшения театров",
-      "title": "Фотопроект. Украшения театров",
-      "deadline": "",
-      "description": "📋 Детали и ТЗ:\nФотопроект. Украшения театров",
-      "location": "",
-      "urls": [],
-      "start_time": null,
-      "end_time": null,
-      "is_all_day": true,
-      "row": "18",
       "sheet": "декабрь 2026"
     },
     {
@@ -9893,7 +9992,60 @@
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
-      "row": "20",
+      "row": "18",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "865d93b95d9bc152@yandex-ag",
+      "date": "2026-12-23",
+      "person_key": "tanya",
+      "person_name": "Таня",
+      "full_text": "(под вопросом) 11:30-15:30 Фотопроект. Украшения театров Локация: Театр Гоголя, Театр Модерн https://disk.yandex.ru/i/vLYmMPZ7VOR9dw",
+      "title": "(под вопросом)  Фотопроект. Украшения театров",
+      "deadline": "",
+      "description": "📍 Адрес: Театр Гоголя, Театр Модерн\n\n🗺 Яндекс Карты: https://yandex.ru/maps/?text=%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F%2C%20%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD\n🧭 Apple Карты: https://maps.apple.com/?q=%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F%2C%20%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD\n\n🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/vLYmMPZ7VOR9dw\n\n📋 Детали и ТЗ:\n(под вопросом) 11:30-15:30 Фотопроект. Украшения театров Локация: Театр Гоголя, Театр Модерн https://disk.yandex.ru/i/vLYmMPZ7VOR9dw",
+      "location": "Театр Гоголя, Театр Модерн",
+      "urls": [
+        "https://disk.yandex.ru/i/vLYmMPZ7VOR9dw"
+      ],
+      "start_time": "11:30",
+      "end_time": "15:30",
+      "is_all_day": false,
+      "row": "18",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "8678832527afdcde@yandex-ag",
+      "date": "2026-12-23",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "До 14.00 ОБРАБОТКА  ФОТО Книжки для слепых детей",
+      "title": "ОБРАБОТКА  ФОТО Книжки для слепых детей",
+      "deadline": "до 14:00",
+      "description": "⏳ Срок сдачи: до 14:00\n\n📋 Детали и ТЗ:\nДо 14.00 ОБРАБОТКА  ФОТО Книжки для слепых детей",
+      "location": "",
+      "urls": [],
+      "start_time": "12:00",
+      "end_time": "14:00",
+      "is_all_day": false,
+      "row": "18",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "ac944830590b4d4c@yandex-ag",
+      "date": "2026-12-23",
+      "person_key": "misha",
+      "person_name": "Михаил Дремин",
+      "full_text": "До 15.00 ОБработка ФОТО Елка (СРВ)",
+      "title": "ОБработка ФОТО Елка (СРВ)",
+      "deadline": "до 15:00",
+      "description": "⏳ Срок сдачи: до 15:00\n\n📋 Детали и ТЗ:\nДо 15.00 ОБработка ФОТО Елка (СРВ)",
+      "location": "",
+      "urls": [],
+      "start_time": "13:00",
+      "end_time": "15:00",
+      "is_all_day": false,
+      "row": "19",
       "sheet": "декабрь 2026"
     },
     {
