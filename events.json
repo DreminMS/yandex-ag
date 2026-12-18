@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:08:11.905173",
+  "updated_at": "2026-12-18T18:40:24.474300",
   "events_by_person": {
     "misha": [
       {
@@ -4052,6 +4052,23 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "9a355d9285470a70@yandex-ag",
+        "date": "2026-12-25",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Монтаж Новогодняя прогулка",
+        "title": "Монтаж Новогодняя прогулка",
+        "deadline": "",
+        "description": "📋 Детали и ТЗ:\nМонтаж Новогодняя прогулка",
+        "location": "",
+        "urls": [],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "14",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "32ce8d9fe1c17351@yandex-ag",
         "date": "2026-12-28",
         "person_key": "ilya",
@@ -5227,6 +5244,25 @@
         "sheet": "декабрь 2026"
       },
       {
+        "uid": "584c135be88d443e@yandex-ag",
+        "date": "2026-12-25",
+        "person_key": "dima",
+        "person_name": "Дмитрий Беляев",
+        "full_text": "Монтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+        "title": "Монтаж ролик в стиле симс 4 (Голосования)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q\n\n📋 Детали и ТЗ:\nМонтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "14",
+        "sheet": "декабрь 2026"
+      },
+      {
         "uid": "37e5434d5213505c@yandex-ag",
         "date": "2026-12-26",
         "person_key": "dima",
@@ -5258,6 +5294,25 @@
         "end_time": null,
         "is_all_day": true,
         "row": "10",
+        "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "afc417ad9a6e68c1@yandex-ag",
+        "date": "2026-12-28",
+        "person_key": "dima",
+        "person_name": "Дмитрий Беляев",
+        "full_text": "Монтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+        "title": "Монтаж ролик в стиле симс 4 (Голосования)",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q\n\n📋 Детали и ТЗ:\nМонтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "8",
         "sheet": "декабрь 2026"
       },
       {
@@ -10074,6 +10129,42 @@
       "sheet": "декабрь 2026"
     },
     {
+      "uid": "9a355d9285470a70@yandex-ag",
+      "date": "2026-12-25",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Монтаж Новогодняя прогулка",
+      "title": "Монтаж Новогодняя прогулка",
+      "deadline": "",
+      "description": "📋 Детали и ТЗ:\nМонтаж Новогодняя прогулка",
+      "location": "",
+      "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "14",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "584c135be88d443e@yandex-ag",
+      "date": "2026-12-25",
+      "person_key": "dima",
+      "person_name": "Дмитрий Беляев",
+      "full_text": "Монтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+      "title": "Монтаж ролик в стиле симс 4 (Голосования)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q\n\n📋 Детали и ТЗ:\nМонтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "14",
+      "sheet": "декабрь 2026"
+    },
+    {
       "uid": "26510a5b43780f4b@yandex-ag",
       "date": "2026-12-25",
       "person_key": "misha",
@@ -10220,6 +10311,25 @@
       "description": "📋 Детали и ТЗ:\nРолик\nпо шаблону к Пульсу пиксель арт  – волшебный шар",
       "location": "",
       "urls": [],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "8",
+      "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "afc417ad9a6e68c1@yandex-ag",
+      "date": "2026-12-28",
+      "person_key": "dima",
+      "person_name": "Дмитрий Беляев",
+      "full_text": "Монтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+      "title": "Монтаж ролик в стиле симс 4 (Голосования)",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q\n\n📋 Детали и ТЗ:\nМонтаж ролик в стиле симс 4 (Голосования) https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/VlQhI9-UbrJ0-Q"
+      ],
       "start_time": null,
       "end_time": null,
       "is_all_day": true,
