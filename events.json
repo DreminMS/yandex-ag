@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:25:21.657579",
+  "updated_at": "2026-12-24T19:49:18.789047",
   "events_by_person": {
     "misha": [
       {
@@ -4014,6 +4014,25 @@
         "is_all_day": true,
         "row": "8",
         "sheet": "декабрь 2026"
+      },
+      {
+        "uid": "c8c4658d69503ac9@yandex-ag",
+        "date": "2027-01-11",
+        "person_key": "ilya",
+        "person_name": "Илья Фесунов",
+        "full_text": "Ролик к открытию \"Пульс столицы\" Баланс белого https://disk.yandex.ru/i/Qls2aHqGzTy0bA",
+        "title": "Ролик к открытию \"Пульс столицы\" Баланс белого",
+        "deadline": "",
+        "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Qls2aHqGzTy0bA\n\n📋 Детали и ТЗ:\nРолик к открытию \"Пульс столицы\" Баланс белого https://disk.yandex.ru/i/Qls2aHqGzTy0bA",
+        "location": "",
+        "urls": [
+          "https://disk.yandex.ru/i/Qls2aHqGzTy0bA"
+        ],
+        "start_time": null,
+        "end_time": null,
+        "is_all_day": true,
+        "row": "47",
+        "sheet": "январь 2027"
       },
       {
         "uid": "eb844514dbb42f45@yandex-ag",
@@ -10331,6 +10350,25 @@
       "is_all_day": true,
       "row": "4",
       "sheet": "декабрь 2026"
+    },
+    {
+      "uid": "c8c4658d69503ac9@yandex-ag",
+      "date": "2027-01-11",
+      "person_key": "ilya",
+      "person_name": "Илья Фесунов",
+      "full_text": "Ролик к открытию \"Пульс столицы\" Баланс белого https://disk.yandex.ru/i/Qls2aHqGzTy0bA",
+      "title": "Ролик к открытию \"Пульс столицы\" Баланс белого",
+      "deadline": "",
+      "description": "🔗 Ссылка на ТЗ: https://disk.yandex.ru/i/Qls2aHqGzTy0bA\n\n📋 Детали и ТЗ:\nРолик к открытию \"Пульс столицы\" Баланс белого https://disk.yandex.ru/i/Qls2aHqGzTy0bA",
+      "location": "",
+      "urls": [
+        "https://disk.yandex.ru/i/Qls2aHqGzTy0bA"
+      ],
+      "start_time": null,
+      "end_time": null,
+      "is_all_day": true,
+      "row": "47",
+      "sheet": "январь 2027"
     },
     {
       "uid": "44cc1fba9a02bb34@yandex-ag",
